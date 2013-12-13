@@ -5,4 +5,4 @@ In this wiki you will find some information about the dependencies and how to bu
 ## Tutorials
 * 5 minutes mini tutorial about to build database and web services
 
-[Installation](wiki/installation)
+[Installation](wiki/Installation)
