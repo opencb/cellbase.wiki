@@ -18,6 +18,9 @@ You must download and build this project
 
 Download last version of CellBase:
 
-> https://github.com/opencb/cellbase
+`git clone https://github.com/opencb/cellbase`
 
+`cd cellbase`
+
+`mvn install -Dskiptests`
 
