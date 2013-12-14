@@ -1,5 +1,5 @@
 ### Testing the software 
-First test that software is correctly installed, you must first follow this tutorial:
+First test that CellBAse Java software is correctly built, you must first follow this tutorial:
 
 https://github.com/opencb/cellbase/wiki/installation
 
