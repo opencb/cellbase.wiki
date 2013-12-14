@@ -6,7 +6,7 @@ CellBase has a small remote dependency with Ensembl, the API version 74 must be 
 http://www.ensembl.org/info/docs/api/api_installation.html
 
 
-### Other dependecies
+### Other OpenCB dependecies
 CellBase depends on **_java-common-libs_** project:
 
 https://github.com/opencb/java-common-libs
