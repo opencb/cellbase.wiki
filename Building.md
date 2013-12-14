@@ -1,4 +1,4 @@
-### Testing software 
+### Testing the software 
 First test that software is correctly installed, you must first follow this tutorial:
 
 https://github.com/opencb/cellbase/wiki/installation
@@ -36,4 +36,9 @@ You must get something like:
     --xref-file <arg>          Output directory to save the JSON result
     For more information or reporting bugs contact me: imedina@cipf.es
 
-### 
+### Downloading the genome sequence and gene annotation data
+Go to CellBase folder and execute:
+
+`cd cellbase/cellbase-build/installation-dir/bin/genome-fetcher`
+
+`./genome-fetcher.py -s "Homo sapiens" --sequence 1 --gene 1 -o /tmp`
