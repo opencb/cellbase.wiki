@@ -40,7 +40,7 @@ Go to CellBase folder and execute:
 
 `cd cellbase/cellbase-build/installation-dir/bin/genome-fetcher`
 
-You **must** change the Ensembl API folder in, for doing this change the value of **$ENSEMBL_LIBS** in file:
+You **must** change the Ensembl API folder in config file, for doing this change the value of **$ENSEMBL_LIBS** in file:
 
 cellbase/cellbase-build/installation-dir/bin/genome-fetcher/DB_config.pm
 
