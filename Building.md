@@ -59,5 +59,5 @@ and execute CellBase CLI, for building genome sequence collection:
 
 For building gene collection:
 
-   java -jar libs/cellbase-build-3.0.0.jar --build gene --gtf-file  --fasta-file 
-   /home/imedina/data/ensembl74/homo_sapiens/sequence/Homo_sapiens.GRCh37.p12.fa.gz -o /tmp/
+    java -jar libs/cellbase-build-3.0.0.jar --build gene --gtf-file  --fasta-file 
+    /home/imedina/data/ensembl74/homo_sapiens/sequence/Homo_sapiens.GRCh37.p12.fa.gz -o /tmp/
