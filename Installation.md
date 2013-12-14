@@ -17,7 +17,7 @@ You must download and build this project
 
 `cd java-common-libs`
 
-`mvn install -Dskiptests`
+`mvn install -DskipTests`
 
 ### CellBase installation
 
@@ -27,7 +27,7 @@ Download last version of CellBase:
 
 `cd cellbase`
 
-`mvn install -Dskiptests`
+`mvn install -DskipTests`
 
 This should build all CellBase Java modules.
 
