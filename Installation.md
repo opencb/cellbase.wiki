@@ -29,3 +29,5 @@ Download last version of CellBase:
 
 `mvn install -Dskiptests`
 
+This should build all CellBase Java modules.
+
