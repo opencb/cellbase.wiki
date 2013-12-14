@@ -13,3 +13,4 @@ You must download and build this prject
 `cd java-common-libs`
 
 `mvn install -Dskiptests`
+
