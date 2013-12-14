@@ -50,5 +50,14 @@ cellbase/cellbase-build/installation-dir/bin/genome-fetcher/DB_config.pm
 This will download the FASTA and GTF data files into _/tmp_ folder
 
 ### Generating the JSON data
+Go to:
+`cd cellbase/cellbase-build/installation-dir`
+
+and execute CellBase CLI, for building genome sequence collection:
 
 `java -jar libs/cellbase-build-3.0.0.jar --build genome-sequence --fasta-file /tmp/homo_sapiens/sequence/Homo_sapiens.GRCh37.p12.fa.gz -o /tmp/`
+
+For building gene collection:
+
+`java -jar libs/cellbase-build-3.0.0.jar --build gene --gtf-file  --fasta-file 
+/home/imedina/data/ensembl74/homo_sapiens/sequence/Homo_sapiens.GRCh37.p12.fa.gz -o /tmp/`
