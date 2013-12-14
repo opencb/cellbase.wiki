@@ -6,11 +6,18 @@ CellBase depends on **_java-common-libs_** project:
 
 https://github.com/opencb/java-common-libs
 
-You must download and build this prject
+You must download and build this project
 
 `git clone https://github.com/opencb/java-common-libs.git`
 
 `cd java-common-libs`
 
 `mvn install -Dskiptests`
+
+### CellBase installation
+
+Download last version of CellBase:
+
+> https://github.com/opencb/cellbase
+
 
