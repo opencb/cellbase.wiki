@@ -5,9 +5,8 @@ https://github.com/opencb/cellbase/wiki/installation
 
 Go to CellBase folder and:
 
-`cd cellbase/cellbase-build/installation-dir`
-
-`cellbase-build/installation-dir`
+    cd cellbase/cellbase-build/installation-dir
+    cellbase-build/installation-dir
 
 You must get something like:
 
@@ -59,5 +58,6 @@ and execute CellBase CLI, for building genome sequence collection:
 
 For building gene collection:
 
-    java -jar libs/cellbase-build-3.0.0.jar --build gene --gtf-file  --fasta-file 
-    /home/imedina/data/ensembl74/homo_sapiens/sequence/Homo_sapiens.GRCh37.p12.fa.gz -o /tmp/
+    java -jar libs/cellbase-build-3.0.0.jar --build gene --gtf-file                    
+      /tmp/homo_sapiens/gene/homo_sapiens.gtf.gz
+     --fasta-file /tmp/homo_sapiens/sequence/Homo_sapiens.GRCh37.p12.fa.gz -o /tmp/
