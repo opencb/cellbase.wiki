@@ -41,9 +41,12 @@ Go to CellBase folder and execute:
 
 `cd cellbase/cellbase-build/installation-dir/bin/genome-fetcher`
 
+You **must** change the Ensembl API folder in, for doing this change the value of **$ENSEMBL_LIBS** in file:
+
+cellbase/cellbase-build/installation-dir/bin/genome-fetcher/DB_config.pm
+
 `./genome-fetcher.py -s "Homo sapiens" --sequence 1 --gene 1 -o /tmp`
 
 This will download the data into _/tmp_ folder
 
 ### Generating the JSON data
-
