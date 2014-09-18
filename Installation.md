@@ -7,7 +7,7 @@ http://www.ensembl.org/info/docs/api/api_installation.html
 
 The CellBase database requires MongoDB 2.6: http://docs.mongodb.org/manual/
 
-In addition, installation of CellBase web services requires Tomcat 7.
+In addition, installation of CellBase Web Services requires Tomcat 7.
 
 ### Building CellBase
 
