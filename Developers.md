@@ -12,4 +12,4 @@
 
 Please, find the data models used to manage CellBase infromation in the links below:
 
-* [[Developers/Variation]]
+* [[Developers:Variation|Variation]]
