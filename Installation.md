@@ -30,6 +30,7 @@ This will download the data files into _/tmp_ folder
 
 ### Generating the JSON data
 Go to:
+
 `cd cellbase/cellbase-build/installation-dir/`
 
 and execute CellBase CLI, for building genome sequence collection:
