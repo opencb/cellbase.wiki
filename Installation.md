@@ -6,7 +6,7 @@ CellBase has a small remote dependency with Ensembl, the API version 76 must be 
 http://www.ensembl.org/info/docs/api/api_installation.html
 
 
-### CellBase installation
+### Building CellBase
 
 Download last version of CellBase:
 
