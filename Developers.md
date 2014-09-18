@@ -14,4 +14,4 @@ Please, find the data models used to manage CellBase infromation in the links be
 
 * Genome sequence
 * Gene
-* [[Variation]]
+* [[Variation|variation-models]]
