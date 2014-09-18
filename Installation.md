@@ -19,14 +19,14 @@ Download last version of CellBase:
 
 This should build all CellBase Java modules.
 
-### Downloading the genome sequence and gene annotation raw data
+### Downloading the genome sequence, gene annotation and variation raw data
 Go to CellBase folder:
 
 `cd cellbase/cellbase-build/installation-dir/bin/genome-fetcher`
 
-`./genome-fetcher.py -s "Homo sapiens" --sequence 1 --gene 1 -o /tmp`
+`./genome-fetcher.py -s "Homo sapiens" --sequence 1 --gene 1 --variation 1 -o /tmp`
 
-This will download the FASTA and GTF data files into _/tmp_ folder
+This will download the raw data files into _/tmp_ folder
 
 ### Generating the JSON data
 Go to:
