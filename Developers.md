@@ -10,7 +10,6 @@
 
 # Data Models
 
-bla bla
+Please, find the data models used to manage CellBase infromation in the links below:
 
-Models
 * Variation
