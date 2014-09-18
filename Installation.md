@@ -1,7 +1,7 @@
 ### Pre-requisites
 Java 7 is the minimum version allowed. Maven is used to build and manage the CellBase project
 
-CellBase has a small remote dependency with Ensembl, the API version 76 must be installed following this tutorial:
+CellBase depends on the ENSEMBL API version 76, which may be installed following this tutorial:
 
 http://www.ensembl.org/info/docs/api/api_installation.html
 
