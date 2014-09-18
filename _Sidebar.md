@@ -3,6 +3,6 @@
 * [[Goals]]
 * [[Installation]]
 * [[Tutorial]]
- * [[Models]]
+   * [[Models]]
 * [[Developers]]
 * [[Who is using it]]
