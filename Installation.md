@@ -5,6 +5,9 @@ CellBase has a small remote dependency with Ensembl, the API version 76 must be 
 
 http://www.ensembl.org/info/docs/api/api_installation.html
 
+The CellBase database requires MongoDB 2.6: http://docs.mongodb.org/manual/
+
+In addition, installation of CellBase web services requires Tomcat 7.
 
 ### Building CellBase
 
