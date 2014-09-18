@@ -46,4 +46,5 @@ For building gene collection:
 
 For building variation collections:
 
-java -Xmx14000m -jar libs/cellbase-build-3.1.0.jar --build variation --indir $INDIR/variation -o $OUTDIR
+    java -jar libs/cellbase-build-3.1.0.jar --build variation 
+     --indir /tmp/homo_sapiens/variation -o /tmp/
