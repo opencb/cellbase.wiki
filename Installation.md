@@ -1,5 +1,5 @@
 ### Pre-requisites
-Java 7 is the minimum version allowed. Maven is used to build and managed CellBase project
+Java 7 is the minimum version allowed. Maven is used to build and manage the CellBase project
 
 CellBase has a small remote dependency with Ensembl, the API version 76 must be installed following this tutorial:
 
