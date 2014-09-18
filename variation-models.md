@@ -1,8 +1,7 @@
-
 ***
 
 Three different data models are managed:
-  * [Variation](variation-models#Variation)
+* [Data Models](variation-models#variation)
 
 ***
 
