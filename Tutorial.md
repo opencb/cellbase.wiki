@@ -46,7 +46,10 @@ cd /tmp/cellbase/cellbase-build/installation-dir/bin/genome-fetcher/
 
 For example, in order to download data sources for the Human Gene, Genome sequence and Variation collections, execute:
 
-`./genome-fetcher.py -s "Homo sapiens" --sequence 1 --gene 1 --variation 1 -o /tmp`
+```
+./genome-fetcher.py -s "Homo sapiens" --sequence 1 --gene 1 
+  --variation 1 -o /tmp`
+```
 
 This will download the data files into _/tmp/homo_sapiens/_ folder, with the following directory structure:
 
