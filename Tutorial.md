@@ -117,12 +117,18 @@ java -jar libs/cellbase-build-3.1.0.jar --build variation
 
 JSON files will be created at _/tmp_ after each of these command lines, e.g.:
 
-`/tmp/genome_sequence.json` 
+```
+/tmp/genome_sequence.json
+
+```
 
 # Installing the database
 MongoDB 2.6 is at least required for loading the JSON files created in the previous step. Mongo databases and collections can be easily loaded by using the _mongoimport_ command, e.g.:
 
-`mongoimport --file /tmp/genome_sequence.json -d hsapiens_cb_v3 -c genome_sequence`
+```
+mongoimport --file /tmp/genome_sequence.json -d hsapiens_cb_v3 
+  -c genome_sequence`
+```
 
 # Using REST web services
 
