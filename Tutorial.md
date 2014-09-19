@@ -167,4 +167,6 @@ For example:
 
 `curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/beta_Thalassemia/phenotype`
 
+  - Get information for all Drosophila Melanogaster chromosomes:
 
+`curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all`
