@@ -50,6 +50,48 @@ For example, in order to download data sources for the Human Gene, Genome sequen
 
 This will download the data files into _/tmp/homo_sapiens/_ folder, with the following directory structure:
 
+```
+/tmp/homo_sapiens/
+├── gene
+│   ├── description.txt
+│   ├── homo_sapiens.gtf.gz
+│   ├── homo_sapiens.gtf.gz.log
+│   └── xrefs.txt
+├── sequence
+│   ├── genome_info.json
+│   ├── Homo_sapiens.GRCh38.fa.gz
+│   └── Homo_sapiens.GRCh38.fa.gz.log
+└── variation
+    ├── attrib.txt.gz
+    ├── attrib.txt.gz.log
+    ├── attrib_type.txt.gz
+    ├── attrib_type.txt.gz.log
+    ├── motif_feature_variation.txt.gz
+    ├── motif_feature_variation.txt.gz.log
+    ├── phenotype_feature_attrib.txt.gz
+    ├── phenotype_feature_attrib.txt.gz.log
+    ├── phenotype_feature.txt.gz
+    ├── phenotype_feature.txt.gz.log
+    ├── phenotype.txt.gz
+    ├── phenotype.txt.gz.log
+    ├── seq_region.txt.gz
+    ├── seq_region.txt.gz.log
+    ├── source.txt.gz
+    ├── source.txt.gz.log
+    ├── structural_variation_feature.txt.gz
+    ├── structural_variation_feature.txt.gz.log
+    ├── study.txt.gz
+    ├── study.txt.gz.log
+    ├── transcript_variation.txt.gz
+    ├── transcript_variation.txt.gz.log
+    ├── variation_feature.txt.gz
+    ├── variation_feature.txt.gz.log
+    ├── variation_synonym.txt.gz
+    ├── variation_synonym.txt.gz.log
+    ├── variation.txt.gz
+    └── variation.txt.gz.log
+```
+
 # Building CellBase
 
 Once we have downloaded the data we can build the Data Models for MongoDB by running the CLI. For example, for building genome sequence collection execute:
@@ -73,8 +115,14 @@ java -jar libs/cellbase-build-3.1.0.jar --build variation
   --indir /tmp/homo_sapiens/variation -o /tmp/
 ```
 
+JSON files will be created at _/tmp_ after each of these command lines, e.g.:
+
+`/tmp/genome_sequence.json` 
 
 # Installing the database
+MongoDB 2.6 is at least required for loading the JSON files created in the previous step. Mongo databases and collections can be easily loaded by using the _mongoimport_ command, e.g.:
+
+`mongoimport --file /tmp/genome_sequence.json -d hsapiens_cb_v3 -c genome_sequence`
 
 # Using REST web services
 
