@@ -2,7 +2,6 @@
 
 Three different data models are managed:
 * [Variation](variation-models#variation)
-* [Variation Phenotype](variation-models#variation-phenotype)
 * [Variation Phenotype Annotation](variation-models#variation-phenotype-annotation)
 
 ***
@@ -178,14 +177,6 @@ Three different data models are managed:
 	"evidence" : "Multiple_observations",
 	"chunkIds" : [
 		"1_21544_1k"
-	]
-
-## Variation phenotype
-
-	"_id" : ObjectId("536caf34338130157481387c"),
-	"phenotype" : "CURRARINO SYNDROME",
-	"associatedGenes" : [
-		"MNX1"
 	]
 
 ## Variation phenotype annotation
