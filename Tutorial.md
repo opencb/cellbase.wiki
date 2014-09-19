@@ -1,8 +1,9 @@
 ***
 
 * [Preliminars](Tutorial#preliminars)
-* [Download data](Tutorial#download-data)
+* [Download data sources](Tutorial#download-data-sources)
 * [Building CellBase](Tutorial#building-cellbase)
+* [Installing the database](Tutorial#building-cellbase)
 * [Using REST web services](Tutorial#using-rest-web-services)
 
 ***
@@ -13,7 +14,7 @@ CellBase comes with a Python program to download all the data sources required f
 ...
 
 
-# Download data
+# Download data sources
 You can find the Python script at...
 
 # Building CellBase
@@ -24,6 +25,8 @@ Tu run the Java CLI you must execute:
 
   java -jar lib/cellbase-build-3.1.0.jar --build 
 
+
+# Installing the database
 
 # Using REST web services
 
