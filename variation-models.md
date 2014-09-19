@@ -8,6 +8,8 @@ Two different data models are managed:
 
 ### Variation
 
+```
+{
 	"_id" : ObjectId("536a5d933381301574b36f9c"),
 	"id" : "rs14171",
 	"chromosome" : "1",
@@ -178,9 +180,13 @@ Two different data models are managed:
 	"chunkIds" : [
 		"1_21544_1k"
 	]
+}
+```
 
 ## Variation phenotype annotation
 
+```
+{
 	"_id" : ObjectId("536a55713381301574550620"),
 	"id" : "rs10283629",
 	"chromosome" : "9",
@@ -199,3 +205,5 @@ Two different data models are managed:
 	"chunkIds" : [
 		"9_21157_1k"
 	]
+}
+```
