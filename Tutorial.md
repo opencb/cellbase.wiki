@@ -8,22 +8,21 @@
 ***
 
 # Preliminars
-CellBase comes with a command line interface (CLI) is written in Java, you will need at least Java 7 for running the CellBase CLI. After the installation you should have a directory with:
+CellBase comes with a Python program to download all the data sources required for building the databases and with a Java command line interface (CLI) for building the database, you will need at least Java 7. After the installation you should have a directory with this structure:
 ...
 ...
 
-Tu run the CLI you must execute:
-
-  java -jar lib/cellbase-build-3.1.0.jar --build 
 
 # Download data
+You can find the Python script at...
 
 # Building CellBase
 
-First we must download the data...
-...
-
 Once we have downloaded the data we can build the Data Models for MongoDB by executing:
+
+Tu run the Java CLI you must execute:
+
+  java -jar lib/cellbase-build-3.1.0.jar --build 
 
 
 # Using REST web services
