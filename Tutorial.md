@@ -135,7 +135,15 @@ mongoimport --file /tmp/genome_sequence.json -d hsapiens_cb_v3
 
 # Using REST web services
 
+The installation of CellBase web services requires Tomcat 7 to be ready in the server machine. After [[building the CellBase code|https://github.com/opencb/cellbase/wiki/Installation/]], the _cellbase.war_ file should be located at:
 
+`/tmp/cellbase/cellbase-server/target/cellbase.war`
+
+Copy _cellbase.war_ into the Tomcat 7 _webapps_ directory, e.g.:
+
+```
+cp /tmp/cellbase/cellbase-server/target/cellbase.war /var/lib/tomcat7/webapps/
+```
 
 
 
