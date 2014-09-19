@@ -1,6 +1,6 @@
 ***
 
-Three different data models are managed:
+Two different data models are managed:
 * [Variation](variation-models#variation)
 * [Variation Phenotype Annotation](variation-models#variation-phenotype-annotation)
 
