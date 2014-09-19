@@ -145,5 +145,17 @@ Copy _cellbase.war_ into the Tomcat 7 _webapps_ directory, e.g.:
 cp /tmp/cellbase/cellbase-server/target/cellbase.war /var/lib/tomcat7/webapps/
 ```
 
+The general structure of a CellBase web service call is:
+
+`servername/cellbase/rest/{version}/{species}/{category}/{subcategory}/id/{resource}?{filters}`
+
+Detailed documentation on CellBase web services can be found at:
+
+[[http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:user-manual]]
+
+For example:
+
+  - Get information of those genes located 
+
 
 
