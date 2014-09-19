@@ -147,7 +147,7 @@ cp /tmp/cellbase/cellbase-server/target/cellbase.war /var/lib/tomcat7/webapps/
 
 The general structure of a CellBase web service call is:
 
-`servername/cellbase/rest/{version}/{species}/{category}/{subcategory}/id/{resource}?{filters}`
+`servername/cellbase/webservices/rest/{version}/{species}/{category}/{subcategory}/id/{resource}?{filters}`
 
 Detailed documentation on CellBase web services can be found at:
 
@@ -155,7 +155,16 @@ Detailed documentation on CellBase web services can be found at:
 
 For example:
 
-  - Get information of those genes located 
+  - Get information of Human genes located in Chromosome 3 between coordinates 55 and 100000; execute
 
+`curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:55-100000/gene`
+
+  - Get data for Mus Musculus BRCA2:
+
+`curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/mmusculus/feature/gene/BRCA2/info` 
+
+  - Get all Human variants associated with beta-Thalassemia:
+
+`curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/beta_Thalassemia/phenotype`
 
 
