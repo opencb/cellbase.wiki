@@ -59,7 +59,7 @@ Heavy files will be downloaded and therefore the time needed for completion may 
         └── variation.txt.gz.log
 ```
 
-If download was successful, you can proceed to building the json objects that should be loaded into the corresponding database: [[Building data]].
+If download was successful, you can proceed to building the json objects that should be loaded into the corresponding database: [[Build & Load Data]].
 
 
 
