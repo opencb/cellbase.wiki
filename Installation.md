@@ -11,7 +11,7 @@ Finally, the CellBase database requires MongoDB 2.6 and installation of Web Serv
 
 Download last version of CellBase:
 
-`git clone https://github.com/opencb/cellbase`
+`prompt$ git clone https://github.com/opencb/cellbase`
 
 If Web Services implemented in Cellbase want to be used in a Tomcat installation, data for connecting to the Cellbase knowledge database must be provided when compiling. These data must be provided by using Maven Profiles. Thus, a user maven profile can be created by including the following code within the user "settings.xml" (please, refer to http://maven.apache.org/settings.html for more information on the "settings.xml" file and Maven Profiles):
 
@@ -35,9 +35,39 @@ If Web Services implemented in Cellbase want to be used in a Tomcat installation
 </profiles>
 ```
 
-`cd cellbase`
+For example, someone wanting to provide connection details for a local database server, listening at port 27017, user fool and password foolPassword may define a user profile like the one below between the <profiles> and </profiles> tags:
 
-`mvn install -DskipTests`
+```
+    <profile>
+      <id>localServer</id>
+      <properties>
+        <CELLBASE.DB.HOST>localhost</CELLBASE.DB.HOST>
+        <CELLBASE.DB.PORT>27017</CELLBASE.DB.PORT>
+        <CELLBASE.DB.USER>fool</CELLBASE.DB.USER>
+        <CELLBASE.DB.PASSWORD>foolPassword</CELLBASE.DB.PASSWORD>
+      </properties>
+    </profile>
+```
+Note: if no user/password are needed both fields can remain empty (no spaces in-between the opening/closing tags), for example:
+
+```
+    <profile>
+      <id>localServer</id>
+      <properties>
+        <CELLBASE.DB.HOST>localhost</CELLBASE.DB.HOST>
+        <CELLBASE.DB.PORT>27017</CELLBASE.DB.PORT>
+        <CELLBASE.DB.USER></CELLBASE.DB.USER>
+        <CELLBASE.DB.PASSWORD></CELLBASE.DB.PASSWORD>
+      </properties>
+    </profile>
+```
+
+Cellbase code can be compiled through the `mvn install` command. Maven profiles can be activated during compilation by using the `-P` option. Thus, Cellbase code can be compiled by running:
+
+```
+prompt$ cd cellbase
+prompt$ mvn install -DskipTests -P localServer
+```
 
 This should build all CellBase Java modules.
 
