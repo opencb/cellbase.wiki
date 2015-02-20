@@ -13,7 +13,7 @@
 * [[Installation]]
 * [[Download and Installation]]
 * [[Download Data Sources]]
-* [[Build Data]]
+* [[Build & Load Data]]
 
 **About**
 * [[Contributing]]
