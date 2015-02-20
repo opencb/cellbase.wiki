@@ -21,7 +21,7 @@ If Web Services implemented in Cellbase want to be used in a Tomcat installation
 ...
 ...
     <profile>
-      <id>cellbase-cafetal</id>
+      <id>PROFILEID</id>
       <properties>
         <CELLBASE.DB.HOST>HOST</CELLBASE.DB.HOST>
         <CELLBASE.DB.PORT>PORT</CELLBASE.DB.PORT>
