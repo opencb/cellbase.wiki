@@ -15,7 +15,7 @@ Download last version of CellBase:
 
 If Web Services implemented in Cellbase want to be used in a Tomcat installation, connection data for connecting to the Cellbase knowledge database must be provided when compiling. These data must be provided by using Maven Profiles. Thus, a user maven profile can be created by including the following code within the user "settings.xml" (please, refer to http://maven.apache.org/settings.html for more information on the "settings.xml" file and Maven Profiles):
 
-`
+```
     <profile>
       <id>cellbase-cafetal</id>
       <properties>
@@ -25,7 +25,7 @@ If Web Services implemented in Cellbase want to be used in a Tomcat installation
         <CELLBASE.DB.PASSWORD></CELLBASE.DB.PASSWORD>
       </properties>
     </profile>
-`
+```
 
 `cd cellbase`
 
