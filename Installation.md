@@ -71,3 +71,24 @@ prompt$ mvn install -DskipTests -P localServer
 
 This should build all CellBase Java modules.
 
+### Installing Web Services - cellbase.war deployment
+
+After building Cellbase code (section above), a `.war` file should have been generated within the `cellbase-server/target` directory, for example:
+
+`/tmp/cellbase/cellbase-server/target/cellbase.war`
+
+Move `cellbase.war` to the appropriate Tomcat directory, for example:
+
+`sudo cp /tmp/cellbase/cellbase-server/target/cellbase.war /var/lib/tomcat7/webapps/`
+
+Check correct deployment:
+
+```
+prompt$ tail /var/log/tomcat7/catalina.out
+INFO: Deploying web application archive /var/lib/tomcat7/webapps/cellbase.war
+Feb 20, 2015 2:02:34 PM org.apache.catalina.startup.HostConfig deployWAR
+INFO: Deployment of web application archive /var/lib/tomcat7/webapps/cellbase.war has finished in 4,192 ms
+```
+
+
+
