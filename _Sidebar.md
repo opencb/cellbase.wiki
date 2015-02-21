@@ -19,5 +19,4 @@
 * [[Contributing]]
 * [[Issue Tracking]]
 * [[Mailing List]]
-* [[License]]
 * [[People and Thanks]]
