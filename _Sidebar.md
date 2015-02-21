@@ -4,7 +4,7 @@
 * [[Architecture]]
 * [[Data sources]]
 * [[Data Models]]
-* [[Releases Notes and Roadmap]]
+* [[Release Notes and Roadmap]]
 * [[Who is using CellBase]]
 
 **Tutorials**
