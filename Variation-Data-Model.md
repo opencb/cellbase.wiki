@@ -1,8 +1,8 @@
 ***
 
 Two different data models are managed:
-* [Variation](variation-data-models#variation)
-* [Variation Phenotype Annotation](variation-data-models#variation-phenotype-annotation)
+* [Variation](variation-data-model#variation)
+* [Variation Phenotype Annotation](variation-data-model#variation-phenotype-annotation)
 
 ***
 
