@@ -2,7 +2,6 @@
 * [[Home]]
 * [[Goals]]
 * [[Architecture]]
-* [[Developers]]
 * [[Data sources]]
 * [[Data Models]]
 * [[Roadmap]]
