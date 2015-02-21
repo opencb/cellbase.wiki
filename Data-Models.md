@@ -65,5 +65,4 @@ A full example can be found here:
 https://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/feature/gene/BRCA2/info
 
 ##### Variation
-
-You can find more detailed information at [Variation Data Model](Variation-Data-Model). 
+You can find more detailed information at [Variation Data Models](Variation-data-models). 
