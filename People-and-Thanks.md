@@ -1,7 +1,7 @@
 
 ### Project leadership
 CellBase (and the rest of OpenCB) project was started by **Ignacio Medina** in **Dr. Joaquin Dopazo** group at CIPF (see below). The first developers from Dopazo's group to be actively involved were Ignacio Medina (currently he is the Head of a Computational Biology Lab at HPC Service at University of Cambridge, UK.), Marta Bleda and Francisco Salavert.
-Today, Cellbase project is carried out by a collaboration among Ignacio Medina (University of Cambridge), Joaquin Dopazo (CIPF) and Justin Paschall (EMBL-EBI). Other contributors are also involved:
+Today, Cellbase project is carried out by a collaboration among Ignacio Medina (University of Cambridge), Joaquin Dopazo (CIPF) and Justin Paschall (EMBL-EBI). Current developers and contributors are:
 * Ignacio Medina (im411@cam.ac.uk): Founder and Project Leader, Bioinformatician. Software Architect & Project Manager.
 * F. Javier Lopez (fjlopez@ebi.ac.uk): Software Engineer and Bioinformatician
 * Pablo Arce (pablo.arce@bioinfomgp.org): Software Engineer and Bioinformatician
