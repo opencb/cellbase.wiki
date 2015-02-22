@@ -5,12 +5,12 @@ During the last years the advances of high-throughput technologies have produced
 
 All these problems make very difficult: a) to integrate or join many different sources into only one database to work or analyze experiments; b) to access and query this information in programmatically way.
 
-To cope with all these problems we have developed a no relational database (NoSQL) that contains the most relevant biological information about genomic features and proteins, gene expression regulation, functional annotation, genomic variation and systems biology information. We have integrated the most relevant repositories such as Ensembl, Uniprot, Omim, COSMIC, IntAct, HapMap, Reactome, and other. The information integrated covers:
+To cope with all these problems we have designed and developed a NoSQL database that integrates the most relevant biological information about genomic features and proteins, gene expression regulation, functional annotation, genomic variation and systems biology information. We use the most relevant repositories such as Ensembl, Uniprot, ClinVar COSMIC or IntAct  among others. The information integrated covers:
 
 * Core features: genes, transcripts, exons, proteins, genome sequence, etc.
-* Regulatory: Jaspar TFBS, miRNA targets, CTCF, Open chromatin, etc.
+* Regulatory: Ensembl regulatory, TFBS, miRNA targets, CTCF, Open chromatin, etc.
 * Functional annotation: OBO ontologies (Gene Ontology, Human Disease Ontology), etc.
-* Genomic variation: dbSNP, HapMap, 1000Genome project, COSMIC, etc.
+* Genomic variation: Ensembl Variation, ClinVar, COSMIC, etc.
 * Systems biology: IntAct , Biogrid, Reactome, gene co-expression, etc.
 
 To make this entire database accessible to researchers, an exhaustive RESTful Web service API has been implemented. This API contains about 80 methods that will facilitate researchers to query and obtain different biological information from a single database saving a lot of time. Another benefit is that researchers can make easily queries about different biological topics and link all this information together as all information is integrated.
