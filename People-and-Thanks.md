@@ -16,5 +16,5 @@ CellBase team would like to thanks the following contributors for their support 
 * Francisco Salavert (fsalavert@cipf.es): Software Engineer and Web Developer
 
 ##### EBI Variation (EMBL-EBI)
-**[EBI Variation](http://www.ebi.ac.uk/about/people/justin-paschall)** team is led by **Dr. Justin Paschall**. Since 2014 he has been contributing CellBase and other OpenCB projects. His ideas and suggestions have been very important. He is also actively involved in developing the Variant Annotation of CellBase. One developer deserves a special mention for his outstanding job done: 
+**[EBI Variation](http://www.ebi.ac.uk/about/people/justin-paschall)** team is led by **Dr. Justin Paschall**. Since 2014 he has been contributing CellBase and other OpenCB projects. His ideas and contrbutions have been very important. He is also actively involved in developing the Variant Annotation of CellBase. One developer deserves a special mention for his outstanding job done: 
 * **F. Javier Lopez** (fjlopez@ebi.ac.uk): Software Engineer and Bioinformatician
