@@ -1,6 +1,5 @@
-# Welcome to the **CellBase** wiki!
 
-## Overview
+### Welcome to the **CellBase** wiki!
 
 During the last years the advances of high-throughput technologies have produced an unprecedented growth of repositories and databases storing relevant biological data. Today there is more biological information than ever but unfortunately the current status of many of these repositories is far from being optimal most of the times. Some of the most common problems are: a) information is spread out in many small repositories and databases, b) lack of standards between different repositories, c) unsupported databases, d) specific and unconnected information, etc.
 
@@ -18,7 +17,7 @@ To make this entire database accessible to researchers, an exhaustive RESTful We
 
 Currently Homo sapiens, Mus musculus and other 20 species are available and many others will be included soon. Results are offered in JSON format, making all this information accessible to both software or web applications.
 
-## Publications
+### Publications
 
 Published at NAR:
 
