@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Goals]]
 * [[Architecture]]
-* [[Data sources]]
+* [[Data Sources]]
 * [[Data Models]]
 * [[Release Notes and Roadmap]]
 * [[Who is using CellBase]]
