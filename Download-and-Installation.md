@@ -1,13 +1,9 @@
-### Pre-requisites
-Java 7 is the minimum version allowed. Maven is used to build and manage the CellBase project
+### Download
+You can get CellBase by either:
+1. Download a tgz from...
+2. Following README documentation to download source code and build the project
 
-CellBase depends on the ENSEMBL API version 76, which may be installed following this tutorial:
-
-http://www.ensembl.org/info/docs/api/api_installation.html
-
-Finally, the CellBase database requires MongoDB 2.6 and installation of Web Services requires Tomcat 7.
-
-### Building CellBase
+##### Building CellBase
 
 Download last version of CellBase:
 
@@ -71,7 +67,25 @@ prompt$ mvn install -DskipTests -P localServer
 
 This should build all CellBase Java modules.
 
-### Installing Web Services - cellbase.war deployment
+
+
+### Installation
+
+##### Pre-requisites
+Java 7+ is the minimum version allowed. Maven is used to build and manage the CellBase project
+
+CellBase depends on the ENSEMBL API version 76, which may be installed following this tutorial:
+
+http://www.ensembl.org/info/docs/api/api_installation.html
+
+Finally, the CellBase database requires MongoDB 2.6 and installation of Web Services requires Tomcat 7.
+
+##### Installing
+Uncompress...
+envirnmonet variable
+testing
+
+##### Installing Web Services - cellbase.war deployment
 
 After building Cellbase code (section above), a `.war` file should have been generated within the `cellbase-server/target` directory, for example:
 
@@ -89,6 +103,5 @@ INFO: Deploying web application archive /var/lib/tomcat7/webapps/cellbase.war
 Feb 20, 2015 2:02:34 PM org.apache.catalina.startup.HostConfig deployWAR
 INFO: Deployment of web application archive /var/lib/tomcat7/webapps/cellbase.war has finished in 4,192 ms
 ```
-
 
 
