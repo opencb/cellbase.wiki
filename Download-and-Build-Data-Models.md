@@ -1,5 +1,17 @@
+This tutorial will first guide you to download a set of raw files from several data sources. These raw files shall contain the core data that will populate the Cellbase knowledgebase. Then, the tutorial will show you how to build the json documents that should be loaded into the Cellbase knowledgebase. However, we have already processed all these data and json documents are available through our FTP server for those users who wish to skip these two sections below. Thus, if you want to skip the sections below, you can directly download json documents from `ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/`. For example, you can download gene, genome sequence, variation, conservation and protein change predictions scores human data models from:
+
+```
+ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/gene.json.gz
+ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/genome_sequence.json.gz
+ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/variation_chr*.json.gz
+ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/conservation_*.json
+ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/prot_func_pred_chr_*.json.gz
+```
+
+For those users willing to build CellBase knowledgbase from scratch, please follow the sections below.
+
 ### Download data sources
-This tutorial will guide you to download a set of raw files from several data sources. These raw files shall contain the core data that will populate the Cellbase knowledgebase. Download can be done through the Cellbase CLI:
+Download can be done through the Cellbase CLI:
 
 `prompt$ /tmp/cellbase/cellbase-app/build/bin/cellbase.sh download --help`
 
@@ -64,8 +76,7 @@ If download was successful, you can proceed to building the json objects that sh
 
 
 ### Build data models
-
-This tutorial will guide you to build the json documents that should be loaded into the Cellbase knowledgebase. The process may be carried out by using the Cellbase CLI:
+The process may be carried out by using the Cellbase CLI:
 
 `prompt$  /tmp/cellbase/cellbase-app/build/bin/cellbase.sh build --help`
 
