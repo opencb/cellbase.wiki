@@ -1,42 +1,34 @@
 ### Using REST web services
-In this tutorial you will learn different ways of accessing to the web services using different technologies and programming languages. There are several public CellBase RESTful web services you can access, you can also follow the [[Download and Installation]] and [[Load Data Models]] tutorials and access to your own RESTful server using localhost:8080. 
+In this tutorial you will learn how to query CellBase web services using different technologies and programming languages. There are several public CellBase RESTful servers you can use. You can also follow the [[Download and Installation]] and [[Load Data Models]] tutorials and install your own RESTful server, then you can use _localhost:8080/cellbase/webservices/rest_. In this tutorial we will use EMBL-EBI CellBase host URL **_www.ebi.ac.uk/cellbase/webservices/rest_** but you can change it by any other host. 
+
+You are encouraged to visit **[[RESTful Web Services]]** documentation to understand and learn how CellBase web services have been designed and implemented.
 
 ##### Using _curl_
-The installation of CellBase web services requires Tomcat 7 to be ready in the server machine. After [[building the CellBase code|https://github.com/opencb/cellbase/wiki/Installation/]], the _cellbase.war_ file should be located at:
+[**_curl_**](http://curl.haxx.se/) is a command line tool and library for transferring data with URL syntax. It supports many different protocols including HTTP what allows to use it to query data.
 
-`/tmp/cellbase/cellbase-server/target/cellbase.war`
-
-Copy _cellbase.war_ into the Tomcat 7 _webapps_ directory, e.g.:
+* Get information of Human genes located in Chromosome 3 between coordinates 55 and 100000; execute
 
 ```
-cp /tmp/cellbase/cellbase-server/target/cellbase.war /var/lib/tomcat7/webapps/
+curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:55-100000/gene
 ```
 
-The general structure of a CellBase web service call is:
+* Get data for Mus Musculus BRCA2:
 
-`servername/cellbase/webservices/rest/{version}/{species}/{category}/{subcategory}/id/{resource}?{filters}`
+```
+curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/mmusculus/feature/gene/BRCA2/info
+``` 
 
-Detailed documentation on CellBase web services can be found at:
+* Get all Human variants associated with beta-Thalassemia:
 
-[[http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:user-manual]]
+```
+curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/beta_Thalassemia/phenotype
+```
 
-For example:
+* Get information for all Drosophila Melanogaster chromosomes:
 
-  - Get information of Human genes located in Chromosome 3 between coordinates 55 and 100000; execute
-
-`curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:55-100000/gene`
-
-  - Get data for Mus Musculus BRCA2:
-
-`curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/mmusculus/feature/gene/BRCA2/info` 
-
-  - Get all Human variants associated with beta-Thalassemia:
-
-`curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/beta_Thalassemia/phenotype`
-
-  - Get information for all Drosophila Melanogaster chromosomes:
-
-`curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all`
+```
+curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all
+```
 
 ##### Using Python
 
