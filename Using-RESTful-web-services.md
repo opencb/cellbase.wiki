@@ -1,5 +1,6 @@
 ### Using REST web services
 
+##### Using _curl_
 The installation of CellBase web services requires Tomcat 7 to be ready in the server machine. After [[building the CellBase code|https://github.com/opencb/cellbase/wiki/Installation/]], the _cellbase.war_ file should be located at:
 
 `/tmp/cellbase/cellbase-server/target/cellbase.war`
@@ -35,3 +36,27 @@ For example:
   - Get information for all Drosophila Melanogaster chromosomes:
 
 `curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all`
+
+##### Using Python
+
+```python
+#!/usr/bin/python
+
+import urllib2
+import json
+import zlib
+
+url = 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1166666-1166667/gene'
+req = urllib2.Request(url)
+req.add_header("Accept-Encoding", "gzip")
+
+response = urllib2.urlopen(req)
+json_data = response.read()
+
+data = zlib.decompress(json_data, 16+zlib.MAX_WBITS)
+data = json.loads(data)
+
+print data
+```
+
+##### Using Java Client
