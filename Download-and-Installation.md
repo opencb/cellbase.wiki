@@ -17,7 +17,7 @@ To run CellBase CLI you will need Java 7+. To execute _download_ command from CL
 Currently CellBase uses MongoDB 2.6 as a database. We recommend using Tomcat 7+ for installing Java Web Services.
 
 ##### Installing
-Uncompress...
+Once you have downloaded you can uncompress the tar.gz
 
 envirnmonet variable
 
