@@ -1,4 +1,4 @@
-This tutorial is intended to explain how to download and CellBase CLI and RESTful web services.
+This tutorial is intended to explain how to download and install CellBase and RESTful web services. To learn how to clone and build CellBase please visit [README](https://github.com/opencb/cellbase/blob/develop/README.md)
 
 ### Getting CellBase
 You can get CellBase software in **two** different ways:
