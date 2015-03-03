@@ -12,12 +12,6 @@ You are encouraged to visit **[[RESTful Web Services]]** documentation to unders
 curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:55-100000/gene
 ```
 
-* Get data for Mus Musculus BRCA2:
-
-```
-curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/mmusculus/feature/gene/BRCA2/info
-``` 
-
 * Get all Human variants associated with beta-Thalassemia:
 
 ```
