@@ -17,6 +17,7 @@
   * [[Build]]
   * [[Load Data]]
   * [[Query]]
+* [[RESTful web services]]
 
 **About**
 * [[Contributing]]
