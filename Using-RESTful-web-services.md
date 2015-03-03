@@ -1,4 +1,5 @@
 ### Using REST web services
+In this tutorial you will learn different ways of accessing to the web services using different technologies and programming languages. There are several public CellBase RESTful web services you can access, you can also follow the [[Download and Installation]] and [[Load Data Models]] tutorials and access to your own RESTful server using localhost:8080. 
 
 ##### Using _curl_
 The installation of CellBase web services requires Tomcat 7 to be ready in the server machine. After [[building the CellBase code|https://github.com/opencb/cellbase/wiki/Installation/]], the _cellbase.war_ file should be located at:
