@@ -48,4 +48,11 @@ data = json.loads(data)
 print data
 ```
 
-##### Using Java Client
+##### Using Java
+
+
+##### Using R
+
+
+##### Using JavaScript
+
