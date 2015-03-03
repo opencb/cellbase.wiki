@@ -13,9 +13,10 @@
 * [[Download and Installation]]
 * [[Download Data Sources]]
 * [[Build & Load Data]]
-* [[Build]]
-* [[Load Data]]
-* [[Query]]
+* [[CLI]]
+  * [[Build]]
+  * [[Load Data]]
+  * [[Query]]
 
 **About**
 * [[Contributing]]
