@@ -2,7 +2,9 @@
 
 The general structure of a CellBase RESTful call is:
 
-`http://HOST_URL/{version}/{species}/{category}/{subcategory}/{id}/{resource}?{filters}`
+```
+http://HOST_URL/{version}/{species}/{category}/{subcategory}/{id}/{resource}?{filters}
+```
 
 Where HOST_URL is http://www.ebi.ac.uk/cellbase/webservices/rest
 
