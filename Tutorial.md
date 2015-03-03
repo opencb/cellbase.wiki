@@ -4,7 +4,6 @@
 * [Download data sources](Tutorial#download-data-sources)
 * [Building CellBase](Tutorial#building-cellbase)
 * [Installing the database](Tutorial#building-cellbase)
-* [Using REST web services](Tutorial#using-rest-web-services)
 
 ***
 
