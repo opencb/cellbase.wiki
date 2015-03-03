@@ -4,11 +4,11 @@ In this tutorial you will learn how to query CellBase web services using differe
 There are several public CellBase RESTful servers you can use. In this tutorial we will use EMBL-EBI CellBase host URL **_www.ebi.ac.uk/cellbase/webservices/rest_** but you can change it by any other host. You can also follow the [[Download and Installation]] and [[Load Data Models]] tutorials and install your own RESTful server, then you can use _localhost:8080/cellbase/webservices/rest_.  
 
 Technologies and programming languages:
-* [curl](Using RESTful web services#Using-curl)
-* [Python](Using RESTful web services#Using-Python)
-* [Java](Using RESTful web services#Using-Java)
-* [R](Using RESTful web services#Using-R)
-* [Javscript](Using RESTful web services#Using-JavaScript)
+* [curl](Using RESTful web services#using-curl)
+* [Python](Using RESTful web services#using-python)
+* [Java](Using RESTful web services#using-java)
+* [R](Using RESTful web services#using-r)
+* [Javscript](Using RESTful web services#using-javascript)
 
 ##### Using _curl_
 [**_curl_**](http://curl.haxx.se/) is a command line tool and library for transferring data with URL syntax. It supports many different protocols including HTTP what allows to use it to query data.
