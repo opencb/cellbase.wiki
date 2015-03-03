@@ -83,7 +83,9 @@ Finally, the CellBase database requires MongoDB 2.6 and installation of Web Serv
 
 ##### Installing
 Uncompress...
+
 envirnmonet variable
+
 testing
 
 ##### Installing Web Services - cellbase.war deployment
