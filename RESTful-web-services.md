@@ -1,3 +1,10 @@
+***
+
+* [Understanding the URL](RESTful-web-services#understanding-the-url)
+* [WS documentation (Swagger)](RESTful-web-services#swagger)
+
+***
+
 # Understanding the URL
 
 The general structure of a CellBase RESTful call is:
@@ -61,44 +68,39 @@ Each Category and Subcategory can have different resources and actions allowed. 
 > NOTE: Resources must always be written in **singular**.
 
 ## Filters and extra options
-Users can add filters or extra-options to the REST query. Some of them can be applied to all queries, but some of them are specific for each subcategory.
+Filters and extra options can be added at the end of the REST query followed by `?`. They are optional and can be combined using the `&` sign. E.g:  
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json&include=id,name,biotype`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json&include=id,name,biotype)
 
-* **General options** (all of them are optional and can be combined):
-  * `output format`: coded as **of**, allowed values are: json (default), protobuf. E.g.:  
-[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json)
-  * `exclude`: name of the fields to be excluded in the output. E.g:  
-[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts)
-  * `include`: name of the fields to be included in the output, the rest will be excluded. E.g:  
-[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype)
-  * `limit`: maximum number of results to be returned. By default, all results are returned. E.g:  
-[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3)
-  * `skip`: number of results to be skipped. By default, no result is omitted. E.g:  
-[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50)
-  * `count`: get the number of results obtained. By default, false. E.g:  
-[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true)
+These are the available filters and options:
+* `output format`: coded as **of**, allowed values are: json (default), protobuf. E.g.:  
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json)
+* `exclude`: name of the fields to be excluded in the output. E.g:  
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts)
+* `include`: name of the fields to be included in the output, the rest will be excluded. E.g:  
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype)
+* `limit`: maximum number of results to be returned. By default, all results are returned. E.g:  
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3)
+* `skip`: number of results to be skipped. By default, no result is omitted. E.g:  
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50)
+* `count`: get the number of results obtained. By default, false. E.g:  
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true)
 
-===== Help and metadata =====
-The available main categories are listed at:
+## Help and metadata
 
-''[[http://ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/|ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/]]''
+The available main categories are listed at:  
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens)
 
-And the available subcategories from a main category are listed at:
+And the available subcategories for a main category are listed at:
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic)
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature)
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/regulatory`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/regulatory)
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/network`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/network)
 
-''[[http://ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/genomic|ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/genomic]]''\\
-''[[http://ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/feature|ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/feature]]''\\
-''[[http://ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/regulatory|ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/regulatory]]''\\
-''[[http://ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/network|ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/network]]''
+Subcategories should specify the type of the _id_. Subcategories can be different for each category and are described within each of the categories mentioned above.
 
-Subcategories should specify the type of the //id field//. Subcategories can be different for each category and are described within each of the categories mentioned above.
+Each subcategory usage is shown by writing the subcategory name followed by **_/help_**, for example:
 
-Each subcategory usage is shown by writting the subcategory name with **''/help''**, for example:
-
-''[[http://ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/feature/gene/help|ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/feature/gene/help]]''
-
-
-
-
-
+[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/help`](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/help)
 
 
 
