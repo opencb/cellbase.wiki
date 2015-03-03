@@ -1,12 +1,12 @@
 This tutorial is intended to explain how to download and CellBase CLI and RESTful web services.
 
 ### Getting CellBase
-You can get CellBase software in two different ways:
+You can get CellBase software in **two** different ways:
 
 1. You can download a built version packaged in a **_tar.gz_** from [**GitHub releases**](https://github.com/opencb/cellbase/releases)
-2. You can download source code by cloning the repository and follow the [**README**](https://github.com/opencb/cellbase/blob/develop/README.md) documentation to build CellBase
+2. or, you can download source code by cloning the repository and following the [**README**](https://github.com/opencb/cellbase/blob/develop/README.md) documentation to build CellBase
 
-If you build CellBase from sources you will need Git and Maven to clone and build the software. After building, CellBase will be in _cellbase-app/build_ folder and should contain the same files and folders that the build versions at [**GitHub releases**](https://github.com/opencb/cellbase/releases)
+If you build CellBase from sources you will need Git and Maven to clone and build the software. After building, CellBase will be built in _cellbase-app/build_ folder and should contain the same files and folders that the built versions at [**GitHub releases**](https://github.com/opencb/cellbase/releases)
 
 
 ### Installation
