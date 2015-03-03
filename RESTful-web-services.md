@@ -2,9 +2,9 @@
 
 The general structure of a CellBase RESTful call is:
 
-```
-www.ebi.ac.uk/cellbase/rest/{version}/{species}/{category}/{subcategory}/{id}/{resource}?{filters}
-```
+`http://HOST_URL/{version}/{species}/{category}/{subcategory}/{id}/{resource}?{filters}`
+
+Where HOST_URL is http://www.ebi.ac.uk/cellbase/webservices/rest
 
 Sections in braces are parameters, so they can be treated as variables.
 
@@ -98,4 +98,3 @@ Each subcategory usage is shown by writting the subcategory name with **''/help'
 Swagger project has been set up and is available at:
 
 https://wwwdev.ebi.ac.uk/cellbase/webservices/
-
