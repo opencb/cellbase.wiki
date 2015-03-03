@@ -13,8 +13,8 @@
 * _[[Download and Installation]]_
 * _[[Download Data Sources]]_
 * _[[Build & Load Data]]_
-* [[Command Line INterface]]
-  * [[Download Sources and Build Data Models]]
+* [[Command Line Interface]]
+  * [[Download and Build Data Models]]
   * [[Load Data Models]]
   * [[Query]]
   * [[Variant Annotation]]
