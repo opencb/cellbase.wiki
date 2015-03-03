@@ -4,6 +4,7 @@
 * [[Architecture]]
 * [[Data Sources]]
 * [[Data Models]]
+* [[RESTful web services]]
 * [[Release Notes and Roadmap]]
 * [[Who is using CellBase]]
 
