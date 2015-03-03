@@ -8,15 +8,16 @@
 * [[Who is using CellBase]]
 
 **Tutorials**
-* [[Tutorial]]
+* _[[Tutorial]]_
 * [[Installation]]
-* [[Download and Installation]]
-* [[Download Data Sources]]
-* [[Build & Load Data]]
-* [[CLI]]
-  * [[Build]]
-  * [[Load Data]]
+* _[[Download and Installation]]_
+* _[[Download Data Sources]]_
+* _[[Build & Load Data]]_
+* [[Command Line INterface]]
+  * [[Download Sources and Build Data Models]]
+  * [[Load Data Models]]
   * [[Query]]
+  * [[Variant Annotation]]
 * [[RESTful web services]]
 
 **About**
