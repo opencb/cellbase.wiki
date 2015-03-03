@@ -1,10 +1,10 @@
-This tutorial is intended to
+This tutorial is intended to explain how to download and CellBase CLI and RESTful web services.
 
-### Download
-You can get CellBase by either:
+### Downloading CellBase
+You can get CellBase software in two different ways:
 
-1. Download a tgz from...
-2. Following README documentation to download source code and build the project
+1. You can download a built version packaged in a **_tar.gz_** from [GitHub releases](https://github.com/opencb/cellbase/releases)
+2. You can download source code boy cloning the repository and follow the [README](https://github.com/opencb/cellbase/blob/develop/README.md) documentation to build CellBase
 
 ##### Building CellBase
 
@@ -108,5 +108,4 @@ INFO: Deploying web application archive /var/lib/tomcat7/webapps/cellbase.war
 Feb 20, 2015 2:02:34 PM org.apache.catalina.startup.HostConfig deployWAR
 INFO: Deployment of web application archive /var/lib/tomcat7/webapps/cellbase.war has finished in 4,192 ms
 ```
-
 
