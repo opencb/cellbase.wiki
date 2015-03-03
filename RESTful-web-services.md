@@ -35,3 +35,8 @@ For example:
   - Get information for all Drosophila Melanogaster chromosomes:
 
 `curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all`
+
+### Swagger
+Swagger project has been set up and is available at:
+
+https://wwwdev.ebi.ac.uk/cellbase/webservices/
