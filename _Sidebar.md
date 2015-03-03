@@ -15,7 +15,7 @@
   * [[Load Data Models]]
   * [[Query]]
   * [[Variant Annotation]]
-* [[RESTful web services]]
+* [[Using RESTful web services]]
 
 **About**
 * [[Contributing]]
