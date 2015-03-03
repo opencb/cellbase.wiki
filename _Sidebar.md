@@ -9,11 +9,10 @@
 
 **Tutorials**
 * _[[Tutorial]]_
-* [[Installation]]
-* _[[Download and Installation]]_
-* _[[Download Data Sources]]_
-* _[[Build & Load Data]]_
+* [[Download and Installation]]
 * [[Command Line Interface]]
+  * _[[Download Data Sources]]_
+  * _[[Build & Load Data]]_
   * [[Download and Build Data Models]]
   * [[Load Data Models]]
   * [[Query]]
