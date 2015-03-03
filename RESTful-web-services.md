@@ -46,30 +46,36 @@ This is the query parameter, it is the feature or term about we want to retrieve
 > NOTE: In order to improve performance, ID lists can be passed together in only one REST call separated by commas. Only 200 IDs are allowed. For larger queries user the CellBase client.
 
 **Examples:**  
-[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000,X:35-459000,4:2334-5555/gene`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000,X:35-459000,4:2334-5555/gene)  
-[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2,BCL2,P53/snp`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2,BCL2,P53/snp)
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000,X:35-459000,4:2334-5555/gene`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000,X:35-459000,4:2334-5555/gene)  
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2,BCL2,P53/snp`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2,BCL2,P53/snp)
 
 
 ## Resources
 Each Category and Subcategory can have different resources and actions allowed. They specify the type of result we want to obtain from the ID.
 
 **Examples:**  
-[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/transcript`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/transcript)  
-[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000/gene`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000/gene)  
-[`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:100000-200000/snp`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:100000-200000/snp)
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/transcript`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/transcript)  
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000/gene`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000/gene)  
+* [`wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:100000-200000/snp`](http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:100000-200000/snp)
  
 > NOTE: Resources must always be written in **singular**.
 
 ## Filters and extra options
-Users can add filters or extra-options to the REST query. Some of them can be applied to all queries, but some of them are specific of each subcategory.
+Users can add filters or extra-options to the REST query. Some of them can be applied to all queries, but some of them are specific for each subcategory.
 
-  * **General options** (all of them are optional):
-    * `output format`: coded as **of**, allowed values are: text, json, zip. Default: text. i.e.:  
-[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000/gene?of=json](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic/region/3:1000-200000/gene?of=json)
-  * `separator`: the character to separate column in results. By default: tab.
-    * //user//: in case of private version.
-    * //password//: in case of private version.
-  * **Specific options**: Every resource or action may have different filters or options, which are described in each category and subcategory.\\ __Examples__:\\ <wrap round box>ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/genomic/region/3:1000-2000000/gene?**biotype=protein_coding,mirna_gene**</wrap> [[http://ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/genomic/region/3:1000-2000000/gene?biotype=protein_coding,mirna_gene|execute]]\\ <wrap round box>ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/genomic/region/12:400000-500000/snp?**consequence_type=non_synonymous_codon,splice_region_variant**</wrap> [[http://ws.bioinfo.cipf.es/cellbase/rest/latest/hsa/genomic/region/12:400000-500000/snp?consequence_type=non_synonymous_codon,splice_region_variant|execute]]
+* **General options** (all of them are optional and can be combined):
+  * `output format`: coded as **of**, allowed values are: json (default), protobuf. E.g.:  
+[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json)
+  * `exclude`: name of the fields to be excluded in the output. E.g:  
+[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts)
+  * `include`: name of the fields to be included in the output, the rest will be excluded. E.g:  
+[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype)
+  * `limit`: maximum number of results to be returned. By default, all results are returned. E.g:  
+[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3)
+  * `skip`: number of results to be skipped. By default, no result is omitted. E.g:  
+[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50)
+  * `count`: get the number of results obtained. By default, false. E.g:  
+[wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true](wwwdev.ebi.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true)
 
 ===== Help and metadata =====
 The available main categories are listed at:
