@@ -3,7 +3,7 @@
 The general structure of a CellBase RESTful call is:
 
 ```
-wwwdev.ebi.ac.uk/cellbase/rest/{version}/{species}/{category}/{subcategory}/{id}/{resource}?{filters}
+www.ebi.ac.uk/cellbase/rest/{version}/{species}/{category}/{subcategory}/{id}/{resource}?{filters}
 ```
 
 Sections in braces are parameters, so they can be treated as variables.
