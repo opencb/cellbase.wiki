@@ -30,7 +30,9 @@ curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/
 curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all
 ```
 
+
 ##### Using Python
+[Python](https://www.python.org/) is a general programming language that lets you work quickly and integrate systems more effectively. You can easily query RESTful web services using _urllib2_ library. This snippet retrieves all the human genes in a particular region.
 
 ```python
 #!/usr/bin/python
@@ -39,7 +41,7 @@ import urllib2
 import json
 import zlib
 
-url = 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1166666-1166667/gene'
+url = 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene'
 req = urllib2.Request(url)
 req.add_header("Accept-Encoding", "gzip")
 
