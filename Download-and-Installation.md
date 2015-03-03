@@ -1,5 +1,6 @@
 ### Download
 You can get CellBase by either:
+
 1. Download a tgz from...
 2. Following README documentation to download source code and build the project
 
