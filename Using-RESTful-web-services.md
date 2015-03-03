@@ -32,7 +32,7 @@ curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/
 
 
 ##### Using Python
-[Python](https://www.python.org/) is a general programming language that lets you work quickly and integrate systems more effectively. You can easily query RESTful web services using _urllib2_ library. This snippet retrieves all the human genes in a particular region.
+[**_Python_**](https://www.python.org/) is a general programming language that lets you work quickly and integrate systems more effectively. You can easily query RESTful web services using _urllib2_ library. This snippet retrieves all the human genes in a particular region.
 
 ```python
 #!/usr/bin/python
