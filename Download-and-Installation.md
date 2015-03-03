@@ -14,10 +14,10 @@ To clone and build CellBase from sources you will need Git and Maven. After exec
 ##### Pre-requisites
 CellBase has been developed and tested under GNU/Linux Mac operating system. It is mainly written in Java so it should work under Windows.
 
-To run CellBase CLI you will need Java 7+. To execute _download_ command from CLI you will also need Perl and [Ensembl API](http://www.ensembl.org/info/docs/api/index.html) installed since it is used to get some generic information. Currently CellBase uses MongoDB 2.6 as a database. We recommend using Tomcat 7+ for installing Java Web Services.
+To run CellBase CLI and web services you will need Java 7+. To execute _download_ command from CLI you will also need Perl and [Ensembl API](http://www.ensembl.org/info/docs/api/index.html) installed since it is used to get some information. Currently CellBase needs MongoDB 2.6+ as a database. We recommend using Tomcat 7+ for installing Java Web Services.
 
 ##### Installing
-We recommend to install the content of the _tar.gz_ or _cellbase-app/build_ folder in a directory. This directory can be located wherever you want in your _home_ or in _/opt_ folders. Let's assume in this tutorial that you create a folder called _cellbase_ in your _home_, then you can uncompress and copy :
+It is good practice to install the content of the _tar.gz_ or _cellbase-app/build_ folder in a directory. This directory can be located wherever you want, typically in your _home_ or in _/opt_ folders. In this tutorial we are going to install CellBase in your _home_ folder, you can create a folder called _cellbase_ and then uncompress and copy the contents by executing:
 
 ```
 mkdir cellbase
