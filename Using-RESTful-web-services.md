@@ -59,6 +59,23 @@ print data
 
 
 ##### Using R
+#!/usr/bin/python
 
+import urllib2
+import json
+import zlib
+
+url = 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene'
+req = urllib2.Request(url)
+req.add_header("Accept-Encoding", "gzip")
+
+response = urllib2.urlopen(req)
+json_data = response.read()
+
+data = zlib.decompress(json_data, 16+zlib.MAX_WBITS)
+data = json.loads(data)
+
+print data
+```
 
 ##### Using JavaScript
