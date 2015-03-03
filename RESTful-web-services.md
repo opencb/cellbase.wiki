@@ -27,7 +27,7 @@ The available parameters are:
 Versions are numbered as _v1_, _v2_, _v3_, etc. At this moment the latest stable version is **_v3_**. However, the latest stable version will be always coded as **_latest_**.
 
 ## Species
-A list of the species available for version v3 can be found [[here | RESTful-web-services#species-list]]
+A list of the species available for version v3 can be found [[here | species-list]]
 Use the abbreviated code to indicate the species. For example, **hsapiens** for _Homo sapiens_ or **mmusculus** for Mus musculus.
 
 ## Category and subcategory
