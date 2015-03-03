@@ -6,19 +6,15 @@ You can get CellBase software in **two** different ways:
 1. You can download a built version packaged in a **_tar.gz_** from [**GitHub releases**](https://github.com/opencb/cellbase/releases)
 2. or, you can download source code by cloning the repository and following the [**README**](https://github.com/opencb/cellbase/blob/develop/README.md) documentation to build CellBase
 
-If you build CellBase from sources you will need Git and Maven to clone and build the software. After building, CellBase will be built in _cellbase-app/build_ folder and should contain the same files and folders that the built versions at [**GitHub releases**](https://github.com/opencb/cellbase/releases)
+If you build CellBase from sources you will need Git and Maven to clone and build the software. After building, CellBase will be built in _cellbase-app/build_ folder and should contain the same files and folders that the built versions at [GitHub releases](https://github.com/opencb/cellbase/releases)
 
 
 ### Installation
 
 ##### Pre-requisites
-Java 7+ is the minimum version allowed. Maven is used to build and manage the CellBase project
+To run CellBase CLI you will need Java 7+. To execute _download_ command from CLI you will also need Perl and [Ensembl API](http://www.ensembl.org/info/docs/api/index.html) installed since it is used to get some generic information.
 
-CellBase depends on the ENSEMBL API version 76, which may be installed following this tutorial:
-
-http://www.ensembl.org/info/docs/api/api_installation.html
-
-Finally, the CellBase database requires MongoDB 2.6 and installation of Web Services requires Tomcat 7.
+Currently CellBase uses MongoDB 2.6 as a database. We recommend using Tomcat 7+ for installing Java Web Services.
 
 ##### Installing
 Uncompress...
