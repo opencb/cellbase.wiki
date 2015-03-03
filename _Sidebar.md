@@ -11,8 +11,6 @@
 * _[[Tutorial]]_
 * [[Download and Installation]]
 * [[Command Line Interface]]
-  * _[[Download Data Sources]]_
-  * _[[Build & Load Data]]_
   * [[Download and Build Data Models]]
   * [[Load Data Models]]
   * [[Query]]
