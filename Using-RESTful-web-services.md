@@ -59,7 +59,7 @@ print data
 
 
 ##### Using R
-[**_R_**](http://r-project.org/) is a programming language and software environment widely used by statisticians and data analysts. You can easily query RESTful web services using _RCurl_ and _rjson_ libraries. This snippet retrieves all the human genes in a particular region.
+[**_R_**](http://r-project.org/) is a programming language and software environment widely used by statisticians and data analysts. You can easily query RESTful web services using [_RCurl_](http://cran.r-project.org/web/packages/RCurl/index.html) and [_rjson_](http://cran.r-project.org/web/packages/rjson/index.html) libraries. This snippet retrieves all the human genes in a particular region.
 
 ```R
 library(RCurl)
