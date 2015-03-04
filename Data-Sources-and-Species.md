@@ -1,4 +1,4 @@
-### Release v3.1.0
+### Current release v3.1.0
 
 ##### Data sources
 
@@ -11,7 +11,7 @@
   * Cosmic
   * Projects: 1000 genomes project, ESP, ExAC
   * HGMD-PUBLIC
-  * Poluphen2/Sift
+  * Polyphen2/Sift
 
 * **Regulatory**: Human and mouse
   * Ensembl 75 Regulatory build
