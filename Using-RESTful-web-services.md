@@ -59,23 +59,30 @@ print data
 
 
 ##### Using R
-#!/usr/bin/python
+[**_R_**](http://r-project.org/) is a programming language and software environment widely used by statisticians and data analysts. You can easily query RESTful web services using _RCurl_ and _rjson_ libraries. This snippet retrieves all the human genes in a particular region.
 
-import urllib2
-import json
-import zlib
+```R
+library(RCurl)
+library(rjson)
 
-url = 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene'
-req = urllib2.Request(url)
-req.add_header("Accept-Encoding", "gzip")
+## Set URL
+url <- 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene?exclude=transcripts'
 
-response = urllib2.urlopen(req)
-json_data = response.read()
+## Retrieve data
+response <- getURL(url)
 
-data = zlib.decompress(json_data, 16+zlib.MAX_WBITS)
-data = json.loads(data)
+## Transform JSON to list
+json.data <- fromJSON(response)
 
-print data
+## Count number of genes found
+num.genes <- length(json.data$response[[1]]$result)
+print( paste0("Number of genes found: ", num.genes))
+
+## print genes
+print("Genes:")
+for (res in json.data$response[[1]]$result){
+  print ( paste(res$name, res$id, res$biotype, sep = ", "))
+}
 ```
 
 ##### Using JavaScript
