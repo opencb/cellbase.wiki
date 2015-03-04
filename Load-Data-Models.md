@@ -13,3 +13,10 @@ ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/prot_func_
 ```
 
 ### Load data models
+After downloading the .json data models, they can be loaded into a mongodb database using the command 'mongoimport'.
+
+The commands to load the files downloaded in the previous examples are:
+```
+gzip -cd gene.json.gz | mongoimport --db cellbase_hsapiens_grch37_v3 --collection gene
+gzip -cd genome_sequence.json.gz | mongoimport --db cellbase_hsapiens_grch37_v3 --collection genome_sequence
+```
