@@ -14,13 +14,13 @@ Technologies and programming languages:
 [**_curl_**](http://curl.haxx.se/) is a command line tool and library for transferring data with URL syntax. It supports many different protocols including HTTP what allows to use it to query data. You can execute in the shell:
 
 ```bash
-# Get information of Human genes located in Chromosome 3 between coordinates 55 and 100000; execute
+# Get information of Human genes located in Chromosome 3 between coordinates 55 and 100000
 curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:55-100000/gene
 
-# Get all Human variants associated with beta-Thalassemia:
+# Get all Human variants associated with beta-Thalassemia
 curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/beta_Thalassemia/phenotype
 
-# Get information for all Drosophila Melanogaster chromosomes:
+# Get information for all Drosophila melanogaster chromosomes
 curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all
 ```
 
