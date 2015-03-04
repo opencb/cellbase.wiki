@@ -42,13 +42,17 @@ import urllib2
 import json
 import zlib
 
+# Make the call to the server
 url = 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene'
 req = urllib2.Request(url)
+
+# Inform to the server we accept gzip compression
 req.add_header("Accept-Encoding", "gzip")
 
 response = urllib2.urlopen(req)
 json_data = response.read()
 
+# Uncompress the gzip result
 data = zlib.decompress(json_data, 16+zlib.MAX_WBITS)
 data = json.loads(data)
 
@@ -56,7 +60,67 @@ print data
 ```
 
 ##### Using Java
+```java
+import org.opencb.biodata.models.feature.Region;
+import org.opencb.cellbase.core.client.CellBaseClient;
+import org.opencb.cellbase.core.common.core.Gene;
+import org.opencb.datastore.core.QueryOptions;
+import org.opencb.datastore.core.QueryResponse;
+import org.opencb.datastore.core.QueryResult;
 
+public class CellBaseClientTest {
+    public static void main(String[] args) throws URISyntaxException, IOException {
+        CellBaseClient cellbaseClient = new CellbaseClient(
+                "wwwdev.ebi.ac.uk", 80, "cellbase/webservices/rest/", "v3", "hsapiens");
+
+        QueryResponse<QueryResult<Gene>> response =
+                cellBaseClient.getGene(CellBaseClient.Category.genomic, CellBaseClient.SubCategory.region,
+                Arrays.asList(new Region("3", 1104666, 1166667)), 
+                new QueryOptions());
+
+        System.out.println(response);
+        return;
+    }
+}
+```
+```java
+import org.glassfish.jersey.client.ClientConfig;
+
+import javax.ws.rs.client.Client;
+import javax.ws.rs.client.ClientBuilder;
+import javax.ws.rs.client.Invocation;
+import javax.ws.rs.core.Response;
+import javax.ws.rs.core.UriBuilder;
+
+import com.fasterxml.jackson.core.JsonFactory;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.ObjectReader;
+
+public class CellBaseJerseyTest {
+
+    private final ObjectMapper objectMapper = new ObjectMapper(new JsonFactory());
+    private final Client client = ClientBuilder.newClient(new ClientConfig());
+
+    public static void main(String[] args) throws URISyntaxException, IOException {
+        Class<?> clazz = Gene.class;
+        URI uri = new URI("http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene?of=json");
+        UriBuilder uriBuilder = UriBuilder.fromUri(uri)
+
+        Invocation.Builder request = client.target(uriBuilder).request();
+        Response response = request.get();
+        String responseStr = response.readEntity(String.class);
+
+        ObjectReader responseReader = objectMapper.reader(objectMapper.getTypeFactory().constructParametricType(
+                QueryResponse.class, objectMapper.getTypeFactory().constructParametricType(
+                QueryResult.class, clazz))));
+
+        QueryResponse<QueryResult<Gene>> response = responseReader.readValue(responseStr);
+
+        System.out.println(response);
+        return;
+    }
+}
+```
 
 ##### Using R
 [**_R_**](http://r-project.org/) is a programming language and software environment widely used by statisticians and data analysts. You can easily query RESTful web services using [_RCurl_](http://cran.r-project.org/web/packages/RCurl/index.html) and [_rjson_](http://cran.r-project.org/web/packages/rjson/index.html) libraries. This snippet retrieves all the human genes in a particular region.
