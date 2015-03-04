@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Goals]]
 * [[Architecture]]
-* [[Data Sources]]
+* [[Data Sources and Species]]
 * [[Data Models]]
 * [[RESTful Web Services]]
 * [[Release Notes and Roadmap]]
