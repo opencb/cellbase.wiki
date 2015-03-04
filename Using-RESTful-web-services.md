@@ -8,7 +8,7 @@ Technologies and programming languages:
 * [Python](Using RESTful web services#using-python)
 * [Java](Using RESTful web services#using-java)
 * [R](Using RESTful web services#using-r)
-* [Javscript](Using RESTful web services#using-javascript)
+* [Javascript](Using RESTful web services#using-javascript)
 
 ##### Using _curl_
 [**_curl_**](http://curl.haxx.se/) is a command line tool and library for transferring data with URL syntax. It supports many different protocols including HTTP what allows to use it to query data. You can execute in the shell:
