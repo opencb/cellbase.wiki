@@ -4,24 +4,38 @@
 
 * **Core features**:
   * [Ensembl 75](http://feb2014.archive.ensembl.org/index.html) (Feb 2014) core data is imported for all species.
-  * UniProt (release Dec 2013)
+  * UniProt (release Jan 2015)
 
 * **Variation**:
-  * dbSNP 138
-  * Cosmic (v67)
+  * Ensembl Variation (dbSNP 138)
+  * Cosmic
   * Projects: 1000 genomes project, ESP, ExAC
   * HGMD-PUBLIC
+  * Poluphen2/Sift
 
-* **Regulatory**:
-  * TFBSs: Ensembl 75 Regulatory build (Human and mouse)
+* **Regulatory**: Human and mouse
+  * Ensembl 75 Regulatory build
   * miRNAs:
     * miRBase (release 20)
     * miRTarBase (release 4.5)
     * TargetScan (release 6.0)
 
+* **Conservation scores**:
+  * PhastCons
+  * PhyloP
+
+* **Clinical association**:
+  * ClinVar
+  * GWAS Catalog
+  * COSMIC
+
 * **Systems biology**:
   * IntAct (release Jan 2014)
   * Reactome 51
+
+* **Others**:
+  * Gene Expression Atlas
+  * Gene disease association: DisGeNET
 
 
 ##### Available species
