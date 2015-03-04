@@ -42,13 +42,14 @@ import urllib2
 import json
 import zlib
 
-# Make the call to the server
+# Prepare the call to the server
 url = 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene'
 req = urllib2.Request(url)
 
 # Inform to the server we accept gzip compression
 req.add_header("Accept-Encoding", "gzip")
 
+# Excute the call and read the result
 response = urllib2.urlopen(req)
 json_data = response.read()
 
@@ -60,6 +61,8 @@ print data
 ```
 
 ##### Using Java
+CellBase comes with a built-in Java client to make easier calling to web services:
+
 ```java
 import org.opencb.biodata.models.feature.Region;
 import org.opencb.cellbase.core.client.CellBaseClient;
@@ -83,6 +86,9 @@ public class CellBaseClientTest {
     }
 }
 ```
+
+You can always query web services using Jersey library:
+ 
 ```java
 import org.glassfish.jersey.client.ClientConfig;
 
