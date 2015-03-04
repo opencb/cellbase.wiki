@@ -19,4 +19,7 @@ The commands to load the files downloaded in the previous examples are:
 ```
 gzip -cd gene.json.gz | mongoimport --db cellbase_hsapiens_grch37_v3 --collection gene
 gzip -cd genome_sequence.json.gz | mongoimport --db cellbase_hsapiens_grch37_v3 --collection genome_sequence
+gzip -cd  variation_chr*json.gz | mongoimport --db cellbase_hsapiens_grch37_v3 --collection variation
+cat conservation_*json | mongoimport  --db cellbase_hsapiens_grch37_v3 --collection conserved_region
+gzip -cd prot_func_pred_chr_*json.gz | mongoimport  --db cellbase_hsapiens_grch37_v3 --collection protein_functional_prediction
 ```
