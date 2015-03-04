@@ -11,7 +11,7 @@ Technologies and programming languages:
 * [Javscript](Using RESTful web services#using-javascript)
 
 ##### Using _curl_
-[**_curl_**](http://curl.haxx.se/) is a command line tool and library for transferring data with URL syntax. It supports many different protocols including HTTP what allows to use it to query data.
+[**_curl_**](http://curl.haxx.se/) is a command line tool and library for transferring data with URL syntax. It supports many different protocols including HTTP what allows to use it to query data. You can execute in the shell:
 
 ```bash
 # Get information of Human genes located in Chromosome 3 between coordinates 55 and 100000; execute
