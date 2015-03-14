@@ -1,36 +1,36 @@
-### Current release v3.1.0
+### Current release v3
 
-##### Data sources
+##### Data sources and versions
 
 * **Core features**:
-  * [Ensembl 75](http://feb2014.archive.ensembl.org/index.html) (Feb 2014) core data is imported for all species.
-  * UniProt (release Jan 2015)
+  * [**Ensembl Release 79**](http://www.ensembl.org/index.html) (March 2015): Core data for all species are built from Ensembl v79, so **_Homo sapiens_** uses now assembly GRCh38.p2 and GENCODE 22, you can query the rest of assemblies at [**Ensembl table of assemblies**](http://www.ensembl.org/info/website/archives/assembly.html). These includes genome sequence, gene sets, variation and regulation. [Ensembl Release 75](http://feb2014.archive.ensembl.org/index.html) (Feb 2014) is used only for keeping old **_Homo sapiens_ GRCh37** assembly.
+  * [**UniProt**](http://www.uniprot.org/) (release March 2015)
 
 * **Variation**:
-  * Ensembl Variation (dbSNP 138)
-  * Cosmic
-  * Projects: 1000 genomes project, ESP, ExAC
-  * HGMD-PUBLIC
+  * Ensembl v79 Variation (dbSNP 142)
+  * Population frequencies: 1000 genomes project, ESP, ExAC.
   * Polyphen2/Sift
 
 * **Regulatory**: Human and mouse
-  * Ensembl 75 Regulatory build
+  * Ensembl v79 Regulatory
   * miRNAs:
-    * miRBase (release 20)
-    * miRTarBase (release 4.5)
-    * TargetScan (release 6.0)
+    * miRBase (Release 21)
+    * miRTarBase (Release 4.5)
+    * TargetScan (Release 6.0)
 
 * **Conservation scores**:
   * PhastCons
   * PhyloP
+  * GERP++
 
 * **Clinical association**:
-  * ClinVar
+  * ClinVar (Release March 2015)
   * GWAS Catalog
   * COSMIC
+  * HGMD-PUBLIC
 
 * **Systems biology**:
-  * IntAct (release Jan 2014)
+  * IntAct (Release March 2015)
   * Reactome 51
 
 * **Others**:
