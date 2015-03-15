@@ -1,6 +1,5 @@
 **General**
 * [[Home]]
-* [[Goals]]
 * [[Architecture]]
 * [[Data Sources and Species]]
 * [[Data Models]]
