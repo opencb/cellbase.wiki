@@ -7,7 +7,7 @@
 
 ###### Protein 
  * [**UniProt**](http://www.uniprot.org/) (Release March 2015)
- * [**InterPro**](http://www.ebi.ac.uk/interpro/) (v50, Release Feb 2015)
+ * [**InterPro v50**](http://www.ebi.ac.uk/interpro/) v50 (Release Feb 2015)
  * Polyphen2/Sift from Ensembl v79
 
 ###### Variation
@@ -24,7 +24,7 @@
 ###### Clinical association
   * ClinVar (Release March 2015)
   * GWAS Catalog
-  * COSMIC
+  * COSMIC v71 (Release March 2015)
   * HGMD-PUBLIC
 
 ###### Conservation scores
