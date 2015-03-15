@@ -80,7 +80,7 @@ public class CellBaseClientTest {
 }
 ```
 
-You can always query web services using Jersey library:
+You can also query RESTful web services using the Java [**_Jersey_**](https://jersey.java.net/) library or any other RESTful client library:
  
 ```java
 import org.glassfish.jersey.client.ClientConfig;
