@@ -2,38 +2,41 @@
 
 ##### Data sources and versions
 
-* **Core features**:
+###### Core features
   * [**Ensembl Release 79**](http://www.ensembl.org/index.html) (March 2015): Core data for all species are built from Ensembl v79, so **_Homo sapiens_** uses now assembly GRCh38.p2 and GENCODE 22, you can query the rest of assemblies at [**Ensembl table of assemblies**](http://www.ensembl.org/info/website/archives/assembly.html). These includes genome sequence, gene sets, variation and regulation. [Ensembl Release 75](http://feb2014.archive.ensembl.org/index.html) (Feb 2014) is used only for keeping old **_Homo sapiens_ GRCh37** assembly.
-  * [**UniProt**](http://www.uniprot.org/) (release March 2015)
 
-* **Variation**:
+###### Protein 
+ * [**UniProt**](http://www.uniprot.org/) (Release March 2015)
+ * [**InterPro**](http://www.ebi.ac.uk/interpro/) (v50, Release Feb 2015)
+ * Polyphen2/Sift from Ensembl v79
+
+###### Variation
   * Ensembl v79 Variation (dbSNP 142)
   * Population frequencies: 1000 genomes project, ESP, ExAC.
-  * Polyphen2/Sift
 
-* **Regulatory**: Human and mouse
+###### Regulatory
   * Ensembl v79 Regulatory
   * miRNAs:
     * miRBase (Release 21)
     * miRTarBase (Release 4.5)
     * TargetScan (Release 6.0)
 
-* **Conservation scores**:
-  * PhastCons
-  * PhyloP
-  * GERP++
-
-* **Clinical association**:
+###### Clinical association
   * ClinVar (Release March 2015)
   * GWAS Catalog
   * COSMIC
   * HGMD-PUBLIC
 
-* **Systems biology**:
+###### Conservation scores
+  * PhastCons
+  * PhyloP
+  * GERP++
+
+###### Systems biology
   * IntAct (Release March 2015)
   * Reactome 51
 
-* **Others**:
+###### Others
   * Gene Expression Atlas
   * Gene disease association: DisGeNET
 
