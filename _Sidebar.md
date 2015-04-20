@@ -13,6 +13,7 @@
 * [[Download and Installation]]
 * [[Command Line Interface]]
   * [[Download and Build Data Models]]
+  * [[Build Data Models]]
   * [[Load Data Models]]
   * [[Query]]
   * [[Variant Annotation]]
