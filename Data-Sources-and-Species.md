@@ -12,7 +12,7 @@
 
 ###### Variation
   * Ensembl v79 Variation (dbSNP 142)
-  * Population frequencies: 1000 genomes project, ESP, ExAC.
+  * Population frequencies: 1000 genomes project, ESP (ExAC in preparation).
 
 ###### Regulatory
   * Ensembl v79 Regulatory
@@ -25,12 +25,11 @@
   * ClinVar (Release March 2015)
   * GWAS Catalog
   * COSMIC v71 (Release March 2015)
-  * HGMD-PUBLIC
 
 ###### Conservation scores
   * PhastCons
   * PhyloP
-  * GERP++
+  * (GERP++ in preparation)
 
 ###### Systems biology
   * IntAct (Release March 2015)
