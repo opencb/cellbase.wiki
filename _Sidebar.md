@@ -7,6 +7,7 @@
 * [[RESTful Web Services]]
 * [[Release Notes and Roadmap]]
 * [[Who is using CellBase]]
+* [[About]]
 
 **Tutorials**
 * _[[Tutorial]]_
