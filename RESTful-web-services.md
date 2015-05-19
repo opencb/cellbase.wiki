@@ -1,12 +1,4 @@
-***
-
-* [Understanding the URL](RESTful-web-services#understanding-the-url)
-* [WS documentation (Swagger)](RESTful-web-services#swagger)
-
-***
-
 ### Understanding the URL
-
 The general structure of a CellBase RESTful call is:
 
 ```
@@ -47,7 +39,7 @@ There are 4 main categories:
 | **Regulatory** | Regulatory category refers to all regulatory interactions involving transcription factors and microRNAs  | TFBSs, miRNAs  |
 | **Network** | Network category makes reference to all types of networks and pathways, including the protein interactome, the regulatory network and Reactome | Pathway  |
 
-## Id
+##### Id
 This is the query parameter, it is the feature or term about we want to retrieve the information (__resource__). Its type must correspond with the __subcategory__.
 
 > NOTE: In order to improve performance, ID lists can be passed together in only one REST call separated by commas. Only 200 IDs are allowed. For larger queries user the CellBase client.
