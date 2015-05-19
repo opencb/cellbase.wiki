@@ -19,9 +19,3 @@
   * [[Query]]
   * [[Variant Annotation]]
 * [[Using RESTful web services]]
-
-**About**
-* [[Contributing]]
-* [[Issue Tracking]]
-* [[Mailing List]]
-* [[People and Thanks]]
