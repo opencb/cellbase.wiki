@@ -13,7 +13,7 @@ The general structure of a CellBase RESTful call is:
 http://HOST_URL/{version}/{species}/{category}/{subcategory}/{id}/{resource}?{filters}
 ```
 
-Where _HOST_URL_ is http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest
+Where **_HOST_URL_** is http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest
 
 Sections in braces are parameters, so they can be treated as variables.
 
