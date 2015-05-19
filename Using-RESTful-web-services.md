@@ -1,7 +1,7 @@
 ### Using REST web services
 In this tutorial you will learn how to query CellBase web services using different technologies and programming languages. You are encouraged to visit **[[RESTful Web Services]]** documentation to understand and learn how CellBase web services have been designed and implemented. 
 
-There are several public CellBase RESTful servers you can use. In this tutorial we will use EMBL-EBI CellBase host URL **_bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest_** but you can change it by any other host. You can also follow the [[Download and Installation]] and [[Load Data Models]] tutorials and install your own RESTful server, then you can use _localhost:8080/cellbase/webservices/rest_.  
+There are several public CellBase RESTful servers you can use. In this tutorial we will use University if Cambridge CellBase host URL **_bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest_** but you can change it to read data from any other host such as EMBL-EBI CellBase installation. You can also follow the [[Download and Installation]] and [[Load Data Models]] tutorials and install your own RESTful server, then you can use _localhost:8080/cellbase/webservices/rest_.  
 
 Technologies and programming languages:
 * [curl](Using RESTful web services#using-curl)
