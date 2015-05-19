@@ -1,7 +1,7 @@
 ### Using REST web services
 In this tutorial you will learn how to query CellBase web services using different technologies and programming languages. You are encouraged to visit **[[RESTful Web Services]]** documentation to understand and learn how CellBase web services have been designed and implemented. 
 
-There are several public CellBase RESTful servers you can use. In this tutorial we will use EMBL-EBI CellBase host URL **_bioinfodev.hpc.cam.ac.uk/cellbase/webservices/rest_** but you can change it by any other host. You can also follow the [[Download and Installation]] and [[Load Data Models]] tutorials and install your own RESTful server, then you can use _localhost:8080/cellbase/webservices/rest_.  
+There are several public CellBase RESTful servers you can use. In this tutorial we will use EMBL-EBI CellBase host URL **_bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest_** but you can change it by any other host. You can also follow the [[Download and Installation]] and [[Load Data Models]] tutorials and install your own RESTful server, then you can use _localhost:8080/cellbase/webservices/rest_.  
 
 Technologies and programming languages:
 * [curl](Using RESTful web services#using-curl)
@@ -15,13 +15,13 @@ Technologies and programming languages:
 
 ```bash
 # Get information of Human genes located in Chromosome 3 between coordinates 55 and 100000
-curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:55-100000/gene
+curl http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:55-100000/gene
 
 # Get all Human variants associated with beta-Thalassemia
-curl http://www.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/beta_Thalassemia/phenotype
+curl http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/beta_Thalassemia/phenotype
 
 # Get information for all Drosophila melanogaster chromosomes
-curl http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all
+curl http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/v3/dmelanogaster/genomic/chromosome/all
 ```
 
 
@@ -36,7 +36,7 @@ import json
 import zlib
 
 # Prepare the call to the server
-url = 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene'
+url = 'http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene'
 req = urllib2.Request(url)
 
 # Inform to the server we accept gzip compression
@@ -67,7 +67,7 @@ import org.opencb.datastore.core.QueryResult;
 public class CellBaseClientTest {
     public static void main(String[] args) throws URISyntaxException, IOException {
         CellBaseClient cellbaseClient = new CellbaseClient(
-                "wwwdev.ebi.ac.uk", 80, "cellbase/webservices/rest/", "v3", "hsapiens");
+                "bioinfo.hpc.cam.ac.uk", 80, "cellbase/webservices/rest/", "v3", "hsapiens");
 
         QueryResponse<QueryResult<Gene>> response =
                 cellBaseClient.getGene(CellBaseClient.Category.genomic, CellBaseClient.SubCategory.region,
@@ -102,7 +102,7 @@ public class CellBaseJerseyTest {
 
     public static void main(String[] args) throws URISyntaxException, IOException {
         Class<?> clazz = Gene.class;
-        URI uri = new URI("http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene?of=json");
+        URI uri = new URI("http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene?of=json");
         UriBuilder uriBuilder = UriBuilder.fromUri(uri)
 
         Invocation.Builder request = client.target(uriBuilder).request();
@@ -129,7 +129,7 @@ library(RCurl)
 library(rjson)
 
 ## Set URL
-url <- 'http://wwwdev.ebi.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene?exclude=transcripts'
+url <- 'http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/region/3:1104666-1166667/gene?exclude=transcripts'
 
 ## Retrieve data
 response <- getURL(url)
