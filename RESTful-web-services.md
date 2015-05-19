@@ -5,7 +5,7 @@
 
 ***
 
-# Understanding the URL
+### Understanding the URL
 
 The general structure of a CellBase RESTful call is:
 
@@ -30,14 +30,14 @@ The available parameters are:
 *`resource`: what the user want to retrieve from the `id`. More information [here](RESTful-web-services#resource).
 
 
-## Version
+##### Version
 Versions are numbered as _v1_, _v2_, _v3_, etc. At this moment the latest stable version is **_v3_**. However, the latest stable version will be always coded as **_latest_**.
 
-## Species
+##### Species
 A list of the species available for version v3 can be found [[here | species-list]]
 Use the abbreviated code to indicate the species. For example, **hsapiens** for _Homo sapiens_ or **mmusculus** for Mus musculus.
 
-## Category and subcategory
+##### Category and subcategory
 There are 4 main categories:
 
 |  Category  |  Description  |  Subcategories  |
@@ -57,7 +57,7 @@ This is the query parameter, it is the feature or term about we want to retrieve
 * [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2,BCL2,P53/snp`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2,BCL2,P53/snp)
 
 
-## Resources
+##### Resources
 Each Category and Subcategory can have different resources and actions allowed. They specify the type of result we want to obtain from the ID.
 
 **Examples:**  
@@ -67,7 +67,7 @@ Each Category and Subcategory can have different resources and actions allowed. 
  
 > NOTE: Resources must always be written in **singular**.
 
-## Filters and extra options
+##### Filters and extra options
 Filters and extra options can be added at the end of the REST query followed by `?`. They are optional and can be combined using the `&` sign. E.g:  
 [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json&include=id,name,biotype`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json&include=id,name,biotype)
 
@@ -85,7 +85,7 @@ These are the available filters and options:
 * `count`: get the number of results obtained. By default, false. E.g:  
 [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true)
 
-## Help and metadata
+##### Help and metadata
 
 The available main categories are listed at:  
 [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens)
@@ -104,7 +104,7 @@ Each subcategory usage is shown by writing the subcategory name followed by **_/
 
 
 
-# Swagger
+### Swagger
 [Swagger](http://swagger.io/) project has been set up and is available at:
 
 https://bioinfo.hpc.cam.ac.uk/cellbase/webservices/
