@@ -69,38 +69,38 @@ Each Category and Subcategory can have different resources and actions allowed. 
 
 ## Filters and extra options
 Filters and extra options can be added at the end of the REST query followed by `?`. They are optional and can be combined using the `&` sign. E.g:  
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json&include=id,name,biotype`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json&include=id,name,biotype)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json&include=id,name,biotype`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json&include=id,name,biotype)
 
 These are the available filters and options:
 * `output format`: coded as **of**, the only allowed value now is _json_ (default), others such as _protobuf_ are being developed. E.g.:  
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?of=json)
 * `exclude`: name of the fields to be excluded in the output. E.g:  
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?exclude=transcripts)
 * `include`: name of the fields to be included in the output, the rest will be excluded. E.g:  
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info?include=id,name,biotype)
 * `limit`: maximum number of results to be returned. By default, all results are returned. E.g:  
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?limit=3)
 * `skip`: number of results to be skipped. By default, no result is omitted. E.g:  
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?skip=50)
 * `count`: get the number of results obtained. By default, false. E.g:  
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/snp?count=true)
 
 ## Help and metadata
 
 The available main categories are listed at:  
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens)
 
 And the available subcategories for a main category are listed at:
-* [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic)
-* [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature)
-* [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/regulatory`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/regulatory)
-* [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/network`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/network)
+* [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/genomic)
+* [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature)
+* [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/regulatory`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/regulatory)
+* [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/network`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/network)
 
 Subcategories should specify the type of the _id_. Subcategories can be different for each category and are described within each of the categories mentioned above.
 
 Each subcategory usage is shown by writing the subcategory name followed by **_/help_**, for example:
 
-[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/help`](bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/help)
+[`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/help`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/help)
 
 
 
