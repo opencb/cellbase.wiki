@@ -12,7 +12,7 @@ Sections in braces are parameters, so they can be treated as variables.
 **Example:**  
 [`bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info`](http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/latest/hsapiens/feature/gene/BRCA2/info)
 
-As is explained later in this documentation, this RESTfull WS will get all the information available for the gene BRCA2 in human using the latest version.
+As is explained later in this documentation, this RESTful WS will get all the information available for the gene BRCA2 in human using the latest version.
 
 The available parameters are:
 * `version`: indicate the CellBase version to retrieve information from. More information [here](RESTful-web-services#version).
