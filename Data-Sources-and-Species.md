@@ -33,12 +33,12 @@
 
 ###### Systems biology
   * IntAct (Release March 2015)
-  * Reactome 51
+  * (Reactome 51 in preparation)
 
 ###### Others
   * Gene Expression Atlas
   * Gene disease association: DisGeNET
-
+  * DGIdb: http://dgidb.genome.wustl.edu/
 
 ##### Available species
 
