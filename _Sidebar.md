@@ -13,7 +13,7 @@
 * _[[Tutorial]]_
 * [[Download and Installation]]
 * [[Command Line Interface]]
-  * [[Download and Build Data Models]]
+  * [[Download Sources]]
   * [[Build Data Models]]
   * [[Load Data Models]]
   * [[Query]]
