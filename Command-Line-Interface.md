@@ -1,7 +1,7 @@
 ### Usage
 The Command Line Interface is provided through the cellbase.sh executable, which can be found in the downloadable .tar.gz at build/bin/cellbase.sh or alternatively at cellbase-server/target/cellbase.sh after compiling the source code:
 
-`
+```
 /tmp/cellbase/build/bin$ ./cellbase.sh 
 
 Program:     CellBase (OpenCB)
@@ -17,7 +17,7 @@ Commands:
                query  Query and fetch data from CellBase database using this command line
   variant-annotation  Annotate variants from VCF files using CellBase and other custom files
            post-load  Complements data already loaded in CellBase
-`
+```
 
 There are **_five_** different commands available in the command line:
 * _download_
