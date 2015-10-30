@@ -16,9 +16,6 @@ To make this entire database accessible to researchers, an exhaustive RESTful We
 
 Currently Homo sapiens, Mus musculus and other 20 species are available and many others will be included soon. Results are offered in JSON format, making all this information accessible to both software or web applications.
 
-### Goals
-
-
 ### Publications
 
 CellBase was published at Nucleic Acids Research (2012):
