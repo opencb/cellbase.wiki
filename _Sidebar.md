@@ -1,7 +1,7 @@
 **General**
 * [[Home]]
 * [[Architecture]]
-* [[Variant annotation]]
+* [[Variant Annotation]]
 * [[Data Sources and Species]]
 * [[Data Models]]
 * [[RESTful Web Services]]
