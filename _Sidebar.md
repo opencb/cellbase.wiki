@@ -17,5 +17,5 @@
   * [[Build Data Models]]
   * [[Load Data Models]]
   * [[Query]]
-  * [[Variant Annotation]]
+  * [[Variant Annotation:variant_annotation_cli]]
 * [[Using RESTful web services]]
