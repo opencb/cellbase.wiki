@@ -12,3 +12,5 @@ Data provided by the variant annotator is the result of integrating most of the 
 
 
 ##### Custom annotations
+
+CellBase provided annotation can be complemented with custom annotations provided by the user. This custom annotations must be provided within a VCF file and will be read from the INFO column.
