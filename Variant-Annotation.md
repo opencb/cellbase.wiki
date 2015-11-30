@@ -21,7 +21,7 @@ Data provided by the variant annotator is the result of integrating most of the 
 <sup>2</sup> PhastCons, PhyloP and GERP
 
 ### Benchmark
-Exhaustive comparison of sequence effect predictions was made against VEP (78) results for the whole 1000 Genome Phase 1 variant set (XX million variants, XXX million effect predictions), yielding a 99.999t% of concordanced with Ensembl VEP Consequence Types (see https://github.com/opencb/cellbase/wiki/Variant-Annotation for a detailed report on known differences).
+Exhaustive comparison of sequence effect predictions was made against VEP (78) results for the whole 1000 Genome Phase 1 variant set (XX million variants, XXX million effect predictions), yielding a 99.9997% of concordanced with Ensembl VEP Consequence Types (see https://github.com/opencb/cellbase/wiki/Variant-Annotation for a detailed report on known differences).
 
 
 ### Custom annotations
