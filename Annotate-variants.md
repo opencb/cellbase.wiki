@@ -2,7 +2,9 @@ The variant annotation tool is integrated within the CellBase code and can be ac
 
 #### Using the RESTful web services ####
 
-Both GET and POST annotation web services are available. These web services can be accessed by either building and accessing the appropriate URL or by using provided Java/Python clients. The URL for accessing the GET web service can be built as:
+Both GET and POST annotation web services are available. These web services can be accessed by either building and accessing the appropriate URL or by using provided Java/Python clients. 
+
+The URL for accessing the GET web service can be built as:
 ``http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/rest/v3/hsapiens/genomic/variant/<VARIANTLIST>/annotation``, ``<VARIANTLIST>`` containing a comma-separated list of the variants to query. For example, the URL for getting the annotation of variants 
 
 ```
