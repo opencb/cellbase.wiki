@@ -8,9 +8,18 @@ The typical input for the CellBase variant annotator will be a VCF file, althoug
 ##### Data sources
 Data provided by the variant annotator is the result of integrating most of the annotations available at the CellBase knowledge base: ENSEMBL's core transcript annotation such as location, id, strand, biotype,etc.; protein annotation provided by UniProt, InterPro, SIFT and PolyPhen; population frequencies provided by the European Variation Archive for The 1000 Genomes Project Phase 3, The Exome Server Project (EVS), The  Exome Aggregation Consortium v3 (ExaC) and The Genomes of the Netherlands (GoNL); sequence conservation from PhastCons and PhyloP; gene expression values from The Genome Expression Atlas and The Genotype-Tissue Expression project (GTEx); gene drug interaction data from The Drug Gene Interaction Database (DGIdb) and the Human Phenotype Ontology database (HPO); clinical variants annotation from ClinVar, The Genome-Wide Association Studies catalog (GWAS) and The Catalogue of Somatic Mutations in Cancer (COSMIC). Sequence effect prediction is also calculated on the fly and described by Sequence Ontology (SO) terms. Exhaustive comparison of sequence effect predictions was made against VEP (78) results for the whole 1000g project phase 1 variant set (XX million variants, XXX million effect predictions), yielding a 99.999% of similarity (see https://github.com/opencb/cellbase/wiki/Variant-Annotation for a detailed report on known differences).
 
-##### Ensembl VEP comparison
+##### Summary
+
+| Annotation           |  Homo Sapiens GRCh37      |  Homo Sapiens GRCh38     | Others                |
+| -------------------- |:-------------------------:|:------------------------:|:----------------------:|
+| Consequence Types    | :heavy_check_mark:        | :heavy_check_mark:       | :heavy_check_mark:    |
+| Conservation Scores  | :heavy_check_mark:        | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| Protein Subs. Scores | :heavy_check_mark:        | :heavy_check_mark:       | :heavy_multiplication_x: |
 
 
-##### Custom annotations
+### Benchmark
+
+
+### Custom annotations
 
 CellBase provided annotation can be complemented with custom annotations provided by the user. This custom annotations must be provided within a VCF file and will be read from the INFO column.
