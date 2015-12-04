@@ -26,4 +26,4 @@ Exhaustive comparison of sequence effect predictions was made against VEP (78) r
 
 ### Custom annotations
 
-CellBase provided annotation can be complemented with custom annotations provided by the user. This custom annotations must be provided within a VCF file and will be read from the INFO column.
+CellBase variant annotations can be complemented with custom annotations provided by the user. This custom annotations must be provided within a VCF file and will be read from the INFO column.
