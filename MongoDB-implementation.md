@@ -1,5 +1,11 @@
 ### (Under construction)
 
+***
+
+* [Gene](MongoDB-implementation#Gene)
+* [Genome Info](MongoDB-implementation#Genome-Info)
+
+***
 CellBase creates one MongoDB database per species and assembly. Databases are named as follows:
 
 ``cellbase_<species>_<assembly>_<cellbase-version>``
