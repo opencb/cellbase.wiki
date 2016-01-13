@@ -40,7 +40,7 @@ clinical (only available for Human)
 MongoDB is by definition schema-less, although documents stored under the same collection will obviously tend to have the same structure. Indexes design is based on expected most frequent queries. 
 
 
-### Gene
+# Gene
 Contains gene core annotation (chromosome, start, end, transcripts, exons, etc.), but also data regarding gene-drug interactions, gene expression, etc.
 
 ```
