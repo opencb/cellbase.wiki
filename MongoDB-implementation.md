@@ -2,7 +2,7 @@
 
 ***
 
-* [Gene](MongoDB-implementation#Gene)
+* [Gene](MongoDB-implementation#gene)
 * [Genome Info](MongoDB-implementation#Genome-Info)
 
 ***
