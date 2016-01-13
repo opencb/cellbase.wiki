@@ -268,4 +268,3 @@ Please, find below an example of a document stored in the _gene_ collection. Tip
 
 
 
-
