@@ -3303,7 +3303,7 @@ Please, find below an example of a document stored in the gene collection. Tip: 
 ```
 {u'status': u'curated', u'xrefs': [{u'id': u'MINT-5214823', u'dbName': u'mint'}, {u'id': u'EBI-495141', u'dbName': u'intact'}], u'detectionMethod': [{u'psimi': u'MI:0030', u'name': u'cross-linking study'}], u'pubmed': u'11717445', u'interactorA': {u'moleculeType': {u'psimi': u'MI:0326', u'name': u'protein'}, u'biologicalRole': [{u'psimi': u'MI:0499', u'name': u'unspecified role'}], u'xrefs': [{u'id': u'Q92851-3', u'dbName': u'uniprotkb'}, {u'id': u'EBI-495122', u'dbName': u'intact'}, {u'id': u'q92851-3', u'dbName': u'display_long'}, {u'id': u'10-C', u'dbName': u'isoform synonym'}, {u'id': u'CASP10', u'dbName': u'gene name'}, {u'id': u'CASP10', u'dbName': u'display_short'}, {u'id': u'MCH4', u'dbName': u'gene name synonym'}, {u'id': u'Apoptotic protease Mch-4', u'dbName': u'gene name synonym'}, {u'id': u'FAS-associated death domain protein interleukin-1B-converting enzyme 2', u'dbName': u'gene name synonym'}, {u'id': u'ICE-like apoptotic protease 4', u'dbName': u'gene name synonym'}, {u'description': u'caspa_human', u'id': u'EBI-495095', u'dbName': u'intact'}], u'id': u'Q92851-3', u'dbName': u'uniprotkb'}, u'interactorB': {u'moleculeType': {u'psimi': u'MI:0326', u'name': u'protein'}, u'biologicalRole': [{u'psimi': u'MI:0499', u'name': u'unspecified role'}], u'xrefs': [{u'id': u'Q92851-3', u'dbName': u'uniprotkb'}, {u'id': u'EBI-495122', u'dbName': u'intact'}, {u'id': u'q92851-3', u'dbName': u'display_long'}, {u'id': u'10-C', u'dbName': u'isoform synonym'}, {u'id': u'CASP10', u'dbName': u'gene name'}, {u'id': u'CASP10', u'dbName': u'display_short'}, {u'id': u'MCH4', u'dbName': u'gene name synonym'}, {u'id': u'Apoptotic protease Mch-4', u'dbName': u'gene name synonym'}, {u'id': u'FAS-associated death domain protein interleukin-1B-converting enzyme 2', u'dbName': u'gene name synonym'}, {u'id': u'ICE-like apoptotic protease 4', u'dbName': u'gene name synonym'}, {u'description': u'caspa_human', u'id': u'EBI-495095', u'dbName': u'intact'}], u'id': u'Q92851-3', u'dbName': u'uniprotkb'}, u'score': [{u'score': 0.4, u'type': u'intact-miscore'}], u'source': [{u'psimi': u'MI:0471', u'name': u'MINT'}], u'authors': [u'Wang et al. (2001)'], u'type': [{u'psimi': u'MI:0915', u'name': u'physical association'}]}
 ```
-Collection: regulatory_region
+# regulatory_region
 
 ```
 {
@@ -3391,7 +3391,7 @@ Please, find below an example of a document stored in the gene collection. Tip: 
 ```
 {u'alias': u'HUVEC_CTCF_ENCODE_Uw_SWEMBL_R015', u'featureType': u'TF_binding_site', u'chunkIds': [u'19_133_2k'], u'end': 267744, u'name': u'CTCF', u'start': 267159, u'frame': u'.', u'_chunkIds': [u'19_133_2k'], u'cellTypes': [u'HUVEC'], u'source': u'SWEmbl_R015', u'score': u'.', u'strand': u'.', u'featureClass': u'Transcription Factor', u'chromosome': u'19'}
 ```
-Collection: variation
+# variation
 
 ```
 {
