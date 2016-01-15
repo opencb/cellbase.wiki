@@ -99,15 +99,6 @@ Contains gene core annotation (chromosome, start, end, transcripts, exons, etc.)
               "type": "string"
             }
           }, 
-          "required": [
-            "experimentId", 
-            "experimentalFactor", 
-            "expression", 
-            "factorValue", 
-            "geneName", 
-            "pvalue", 
-            "technologyPlatform"
-          ], 
           "type": "object"
         }
       ], 
@@ -211,22 +202,6 @@ Contains gene core annotation (chromosome, start, end, transcripts, exons, etc.)
                       "type": "string"
                     }
                   }, 
-                  "required": [
-                    "cdnaCodingEnd", 
-                    "cdnaCodingStart", 
-                    "cdsEnd", 
-                    "cdsStart", 
-                    "chromosome", 
-                    "end", 
-                    "exonNumber", 
-                    "genomicCodingEnd", 
-                    "genomicCodingStart", 
-                    "id", 
-                    "phase", 
-                    "sequence", 
-                    "start", 
-                    "strand"
-                  ], 
                   "type": "object"
                 }
               ], 
@@ -273,56 +248,18 @@ Contains gene core annotation (chromosome, start, end, transcripts, exons, etc.)
                       "type": "string"
                     }
                   }, 
-                  "required": [
-                    "dbDisplayName", 
-                    "dbName", 
-                    "id"
-                  ], 
                   "type": "object"
                 }
               ], 
               "type": "array"
             }
           }, 
-          "required": [
-            "biotype", 
-            "cDnaSequence", 
-            "cdnaCodingEnd", 
-            "cdnaCodingStart", 
-            "cdsLength", 
-            "chromosome", 
-            "end", 
-            "exons", 
-            "genomicCodingEnd", 
-            "genomicCodingStart", 
-            "id", 
-            "name", 
-            "start", 
-            "status", 
-            "strand", 
-            "xrefs"
-          ], 
           "type": "object"
         }
       ], 
       "type": "array"
     }
   }, 
-  "required": [
-    "_chunkIds", 
-    "biotype", 
-    "chromosome", 
-    "description", 
-    "end", 
-    "expressionValues", 
-    "id", 
-    "name", 
-    "source", 
-    "start", 
-    "status", 
-    "strand", 
-    "transcripts"
-  ], 
   "type": "object"
 }
 ```
@@ -382,12 +319,6 @@ General chromosome info:
                       "type": "integer"
                     }
                   }, 
-                  "required": [
-                    "end", 
-                    "name", 
-                    "stain", 
-                    "start"
-                  ], 
                   "type": "object"
                 }
               ], 
@@ -409,14 +340,6 @@ General chromosome info:
               "type": "integer"
             }
           }, 
-          "required": [
-            "cytobands", 
-            "end", 
-            "isCircular", 
-            "name", 
-            "size", 
-            "start"
-          ], 
           "type": "object"
         }
       ], 
@@ -446,12 +369,6 @@ General chromosome info:
                       "type": "integer"
                     }
                   }, 
-                  "required": [
-                    "end", 
-                    "name", 
-                    "stain", 
-                    "start"
-                  ], 
                   "type": "object"
                 }
               ], 
@@ -473,25 +390,12 @@ General chromosome info:
               "type": "integer"
             }
           }, 
-          "required": [
-            "cytobands", 
-            "end", 
-            "isCircular", 
-            "name", 
-            "size", 
-            "start"
-          ], 
           "type": "object"
         }
       ], 
       "type": "array"
     }
   }, 
-  "required": [
-    "chromosomes", 
-    "species", 
-    "supercontigs"
-  ], 
   "type": "object"
 }
 ```
@@ -569,16 +473,6 @@ u'end': 37800000, u'name': u'q22.12'}, {u'start': 37800001, u'stain': u'gneg', u
       "type": "integer"
     }
   }, 
-  "required": [
-    "_chunkIds", 
-    "assembly", 
-    "chunkId", 
-    "end", 
-    "sequence", 
-    "sequenceName", 
-    "sequenceType", 
-    "start"
-  ], 
   "type": "object"
 }
 ```
@@ -625,15 +519,6 @@ Please, find below an example of a document stored in the gene collection. Tip: 
       "type": "array"
     }
   }, 
-  "required": [
-    "_chunkIds", 
-    "chromosome", 
-    "chunkId", 
-    "end", 
-    "start", 
-    "type", 
-    "values"
-  ], 
   "type": "object"
 }
 ```
@@ -698,27 +583,12 @@ Please, find below an example of a document stored in the gene collection. Tip: 
                   "type": "string"
                 }
               }, 
-              "required": [
-                "evidence", 
-                "value"
-              ], 
               "type": "object"
             }, 
             "type": {
               "type": "string"
             }
           }, 
-          "required": [
-            "event", 
-            "evidence", 
-            "interactant", 
-            "isoform", 
-            "link", 
-            "location", 
-            "subcellularLocation", 
-            "text", 
-            "type"
-          ], 
           "type": "object"
         }
       ], 
@@ -752,10 +622,6 @@ Please, find below an example of a document stored in the gene collection. Tip: 
                       "type": "string"
                     }
                   }, 
-                  "required": [
-                    "type", 
-                    "value"
-                  ], 
                   "type": "object"
                 }
               ], 
@@ -765,12 +631,6 @@ Please, find below an example of a document stored in the gene collection. Tip: 
               "type": "string"
             }
           }, 
-          "required": [
-            "evidence", 
-            "id", 
-            "property", 
-            "type"
-          ], 
           "type": "object"
         }
       ], 
@@ -809,11 +669,6 @@ Please, find below an example of a document stored in the gene collection. Tip: 
                       "type": "string"
                     }
                   }, 
-                  "required": [
-                    "evidence", 
-                    "position", 
-                    "status"
-                  ], 
                   "type": "object"
                 }, 
                 "end": {
@@ -829,18 +684,9 @@ Please, find below an example of a document stored in the gene collection. Tip: 
                       "type": "string"
                     }
                   }, 
-                  "required": [
-                    "evidence", 
-                    "position", 
-                    "status"
-                  ], 
                   "type": "object"
                 }
               }, 
-              "required": [
-                "begin", 
-                "end"
-              ], 
               "type": "object"
             }, 
             "type": {
@@ -851,14 +697,6 @@ Please, find below an example of a document stored in the gene collection. Tip: 
               "type": "array"
             }
           }, 
-          "required": [
-            "description", 
-            "evidence", 
-            "id", 
-            "location", 
-            "type", 
-            "variation"
-          ], 
           "type": "object"
         }
       ], 
@@ -883,20 +721,12 @@ Please, find below an example of a document stored in the gene collection. Tip: 
                       "type": "string"
                     }
                   }, 
-                  "required": [
-                    "evidence", 
-                    "type", 
-                    "value"
-                  ], 
                   "type": "object"
                 }
               ], 
               "type": "array"
             }
           }, 
-          "required": [
-            "name"
-          ], 
           "type": "object"
         }
       ], 
@@ -921,11 +751,6 @@ Please, find below an example of a document stored in the gene collection. Tip: 
               "type": "string"
             }
           }, 
-          "required": [
-            "evidence", 
-            "id", 
-            "value"
-          ], 
           "type": "object"
         }
       ], 
