@@ -1,19 +1,5 @@
 ### (Under construction)
 
-***
-
-* [gene](MongoDB-implementation#gene)
-* [genome_info](MongoDB-implementation#genome-info)
-* [genome_sequence](MongoDB-implementation#genome_sequence)
-* [conservation](MongoDB-implementation#conservation)
-* [protein](MongoDB-implementation#protein)
-* [protein_functional_prediction](MongoDB-implementation#protein_functional_prediction)
-* [protein_protein_interaction](MongoDB-implementation#protein_protein_interaction)
-* [regulatory_region](MongoDB-implementation#regulatory_region)
-* [variation](MongoDB-implementation#variation)
-* [clinical](MongoDB-implementation#clinical)
-
-***
 CellBase creates one MongoDB database per species and assembly. Databases are named as follows:
 
 ``cellbase_<species>_<assembly>_<cellbase-version>``
@@ -46,6 +32,19 @@ clinical (only available for Human)
 ```
 
 MongoDB is by definition schema-less, although documents stored under the same collection will obviously tend to have the same structure. Indexes design is based on expected most frequent queries. 
+
+Please find below collection schemas and examples of documents stored in each collection:
+
+* [gene](MongoDB-implementation#gene)
+* [genome_info](MongoDB-implementation#genome-info)
+* [genome_sequence](MongoDB-implementation#genome_sequence)
+* [conservation](MongoDB-implementation#conservation)
+* [protein](MongoDB-implementation#protein)
+* [protein_functional_prediction](MongoDB-implementation#protein_functional_prediction)
+* [protein_protein_interaction](MongoDB-implementation#protein_protein_interaction)
+* [regulatory_region](MongoDB-implementation#regulatory_region)
+* [variation](MongoDB-implementation#variation)
+* [clinical](MongoDB-implementation#clinical)
 
 
 # Gene
