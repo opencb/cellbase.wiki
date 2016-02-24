@@ -34,7 +34,7 @@ MongoDB is by definition schema-less, although documents stored under the same c
 Please find below collection schemas and examples of documents stored in each collection:
 
 * [gene](MongoDB-implementation#gene)
-* [genome_info](MongoDB-implementation#genome-info)
+* [genome_info](MongoDB-implementation#genome_info)
 * [genome_sequence](MongoDB-implementation#genome_sequence)
 * [conservation](MongoDB-implementation#conservation)
 * [protein](MongoDB-implementation#protein)
