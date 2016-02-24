@@ -1,3 +1,13 @@
+### (Under construction)
+
+### Web Services end points: Swagger
+
+A list of all available web services end points is available at:
+
+https://bioinfo.hpc.cam.ac.uk/cellbase/webservices/
+
+powered by the [Swagger](http://swagger.io/) project.
+
 ### Understanding the URL
 The general structure of a CellBase RESTful call is:
 
@@ -96,7 +106,3 @@ Each subcategory usage is shown by writing the subcategory name followed by **_/
 
 
 
-### Swagger
-[Swagger](http://swagger.io/) project has been set up and is available at:
-
-https://bioinfo.hpc.cam.ac.uk/cellbase/webservices/
