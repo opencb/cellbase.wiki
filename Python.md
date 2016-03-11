@@ -31,23 +31,25 @@ Available options: "clinical","exon","gene","variant","chromosome","meta","prote
 
 ### --method
 Available methods depend on selected data type at the previous --type parameter:
-**clinical:** "all","help","listAcc","phenotype-gene"
 
-**exon:** "stats","first","help","model","count","aminos","info","region","sequence","transcript"
-**gene:** "tfbs","biotype","count","first","help","list","model","stats","clinical","info","mirna_target","mutation","next","ppi","protein","snp","stats","all","transcript","count","first","fullinfo","function_prediction","gene","mutation","region","sequence","variation"
+**clinical:** "all", "help", "listAcc", "phenotype-gene"
 
-**chromosome:** "all","help","list","model","ctyoband","info","size"
+**exon:** "stats", "first", "help", "model", "count", "aminos", "info", "region", "sequence", "transcript"
 
-**meta:** "help","species","versions"
+**gene:** "tfbs", "biotype", "count", "first", "help", "list", "model", "stats", "clinical", "info", "mirna_target", "mutation", "next", "ppi", "protein", "snp", "stats", "all", "transcript", "count", "first", "fullinfo", "function_prediction", "gene", "mutation", "region", "sequence", "variation"
 
-**protein:** "gene","help","model","fullinfo","all","info","name","reference","sequence","transcript"
+**chromosome:** "all", "help", "list", "model", "ctyoband", "info", "size"
 
-**region:** "exon","help","model","clinical","conservation","conserved_region","cpg_island","cytoband","tfbs","gene","mutation","phenotype","regulatory","sequence","snp","structural_variation","transcript"
+**meta:** "help", "species", "versions"
 
-**snp:** "xref","consequence_types","count","first","help","model","sequence","phenotypes","regulatory","stats","info","next","phenotype","population_frequency","consequence_type"
+**protein:** "gene", "help", "model", "fullinfo", "all", "info", "name", "reference", "sequence", "transcript"
 
-**species:** "help","info"
+**region:** "exon", "help", "model", "clinical", "conservation", "conserved_region", "cpg_island", "cytoband", "tfbs", "gene", "mutation", "phenotype", "regulatory", "sequence", "snp", "structural_variation", "transcript"
 
-**tf:** "annotation","help","tfbs"
+**snp:** "xref", "consequence_types", "count", "first", "help", "model", "sequence", "phenotypes", "regulatory", "stats", "info", "next", "phenotype", "population_frequency", "consequence_type"
 
-**id:** "help","model","contains","gene","info","snp","starts_with","xref"
+**species:** "help", "info"
+
+**tf:** "annotation", "help", "tfbs"
+
+**id:** "help", "model", "contains", "gene", "info", "snp", "starts_with", "xref"
