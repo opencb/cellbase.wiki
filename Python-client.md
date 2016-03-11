@@ -3,6 +3,8 @@ Python client code is implemented for Python 3 and distributed together with the
 ```
 cellbase/clients/python
 ```
+## Command Line Interface
+
 The client provides a CLI which can be accessed through the executable at:
 
 ```
@@ -53,3 +55,6 @@ Available methods depend on selected data type at the previous --type parameter:
 **tf:** "annotation", "help", "tfbs"
 
 **id:** "help", "model", "contains", "gene", "info", "snp", "starts_with", "xref"
+
+## Configuration
+
