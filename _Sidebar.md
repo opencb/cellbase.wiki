@@ -21,4 +21,4 @@
   * [[Annotate variants]]
 * [[Using RESTful web services]]
 * [[Using CellBase clients]]
-  * [[Python]]
+  * [[Python client]]
