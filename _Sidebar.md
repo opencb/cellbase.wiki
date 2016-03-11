@@ -20,3 +20,5 @@
   * [[Query]]
   * [[Annotate variants]]
 * [[Using RESTful web services]]
+* [[Using clients]]
+  * [[Python]]
