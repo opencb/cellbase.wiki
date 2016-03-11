@@ -28,10 +28,10 @@ optional arguments:
 
 The CLI will access CellBase data through the REST API and implements all its functionality. Please, see below allowed values for --type and --method parameters:
 
-### --type
+#### --type
 Available options: "clinical","exon","gene","variant","chromosome","meta","protein","snp","tf","id"
 
-### --method
+#### --method
 Available methods depend on selected data type at the previous --type parameter:
 
 **clinical:** "all", "help", "listAcc", "phenotype-gene"
@@ -57,4 +57,19 @@ Available methods depend on selected data type at the previous --type parameter:
 **id:** "help", "model", "contains", "gene", "info", "snp", "starts_with", "xref"
 
 ## Configuration
-
+Client configuration parameters can be found at:
+```
+cellbase/clients/python/lib/resources/configuration.json
+```
+Main configuration parameters have to do with the CellBase _version_ the client will query, host _url_ and host _port_. Please see below an example of the _configuration.json_ content:
+```
+{
+  "version": "v3",
+  "apiVersion": "v3.1",
+  "wiki": "https://github.com/opencb/cellbase/wiki",
+  "database": {
+	"host": "bioinfodev.hpc.cam.ac.uk",
+    "port": 80
+  }
+}
+```
