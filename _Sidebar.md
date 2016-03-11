@@ -6,6 +6,8 @@
 * [[Data Models]]
 * [[MongoDB implementation]]
 * [[RESTful Web Services]]
+* [[Clients]]
+  * [[Python]]
 * [[Release Notes and Roadmap]]
 * [[Who is using CellBase]]
 * [[About]]
