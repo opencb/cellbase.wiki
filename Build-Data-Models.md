@@ -117,3 +117,5 @@ variation_chrMT.json.gz
 variation_chrX.json.gz
 variation_chrY.json.gz
 ```
+
+If `build` was successful, you can proceed to loading the data models into the database: [[Load Data Models]].
