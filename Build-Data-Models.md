@@ -1,4 +1,3 @@
-### Build data models
 The process may be carried out by using the Cellbase CLI:
 
 ```
