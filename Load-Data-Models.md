@@ -1,4 +1,3 @@
-## (Deprecated: currently being updated)
 ### Getting data models
 There are two ways of getting the data models that shall populate the CellBase database:
 
