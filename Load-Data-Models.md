@@ -46,3 +46,23 @@ Please, note that the whole loading and indexing process may need ~24h to comple
 
 Variant annotation provided by default for the `variation` dataset, when building CellBase data from scratch, is ENSEMBL variation annotation. CellBase pre-annotated `variation` collection can only be obtained by the pre-built models provided at http://bioinfo.hpc.cam.ac.uk/downloads/cellbase/v4/homo_sapiens_grch37/mongodb/. Likewise, population frequencies for 1000 genomes project, UK10K project, GoNL project, ExAC, etc., are not included by default if building the models from scratch. These data are obtained by the CellBase team thanks to additional collaborations and will only be found at the already built `variation` data models provided at: http://bioinfo.hpc.cam.ac.uk/downloads/cellbase/v4/homo_sapiens_grch37/mongodb/
 
+After successful load of all data, the corresponding database shall look like:
+
+```
+$ mongo mongodb-dev/cellbase_hsapiens_grch37_v4
+MongoDB shell version: 3.0.9
+connecting to: mongodb-dev/cellbase_hsapiens_grch37_v4
+> show collections;
+protein_protein_interaction
+clinical
+protein
+conservation
+gene
+genome_info
+variation_functional_score
+genome_sequence
+regulatory_region
+protein_functional_prediction
+variation
+```
+
