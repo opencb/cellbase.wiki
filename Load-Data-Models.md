@@ -2,41 +2,48 @@
 ### Getting data models
 There are two ways of getting the data models that shall populate the CellBase database:
 
-1. For those users willing to build CellBase knowledgbase from scratch, please follow the tutorial [[https://github.com/opencb/cellbase/wiki/Download-and-Build-Data-Models]]
-2. Download json documents from `ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/`. For example, you can download gene, genome sequence, variation, conservation and protein change predictions scores human data models from:
-
-```
-ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/gene.json.gz
-ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/genome_sequence.json.gz
-ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/variation_chr*.json.gz
-ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/conservation_*.json.gz
-ftp://ftp.ebi.ac.uk/pub/databases/eva/opencb/cellbase/v3/homo_sapiens/prot_func_pred_chr_*.json.gz
-```
+1. For those users willing to build CellBase knowledgbase from scratch, please follow the tutorial [[Download Sources]]
+2. Download data models from http://bioinfo.hpc.cam.ac.uk/downloads/cellbase/v4/homo_sapiens_grch37/mongodb/. 
 
 ### Load data models
-After downloading the .json data models, they can be loaded into a mongodb database using the command 'mongoimport'.
+**Please, note** that before loading the data models into the database the CellBase code must have been previously compiled with maven and injected with database credentials, as explained at the [[README.md | https://github.com/opencb/cellbase/blob/develop/README.md]] file.
 
-The commands to load the files downloaded in the previous examples are:
+Use the CellBase CLI to load the data models:
+
 ```
-gzip -cd gene.json.gz | mongoimport --db cellbase_hsapiens_grch37_v3 --collection gene
-gzip -cd genome_sequence.json.gz | mongoimport --db cellbase_hsapiens_grch37_v3 --collection genome_sequence
-gzip -cd  variation_chr*json.gz | mongoimport --db cellbase_hsapiens_grch37_v3 --collection variation
-gzip -cd  conservation_*json.gz | mongoimport  --db cellbase_hsapiens_grch37_v3 --collection conserved_region
-gzip -cd prot_func_pred_chr_*json.gz | mongoimport  --db cellbase_hsapiens_grch37_v3 --collection protein_functional_prediction
+cellbase/build/bin$ ./cellbase.sh load
+The following options are required: -i, --input -d, --data     --database 
+
+Usage:   cellbase.sh load [options]
+
+Options:
+      -C, --config         STRING     CellBase configuration.json file. Have a look at 
+                                      cellbase/cellbase-core/src/main/resources/configuration.json for an example 
+    * -d, --data           STRING     Data model type to be loaded, i.e. genome, gene, ... 
+    *     --database       STRING     Data model type to be loaded, i.e. genome, gene, ... 
+          --field          STRING     Use this parameter when an custom update of the database documents is required. Indicate herethe 
+                                      full path to the document field that must be updated, e.g. annotation.populationFrequencies. This 
+                                      parameter must be used togetherwith a custom file provided at --input and the data to update 
+                                      indicated at --data. 
+      -h, --help                      Display this help and exit [false]
+    * -i, --input          STRING     Input directory with the JSON data models to be loaded. Can also be used to specify acustom json 
+                                      file to be loaded (look at the --field parameter). 
+      -l, --loader         STRING     Database specific data loader to be used [org.opencb.cellbase.mongodb.loader.MongoDBCellBaseLoader]
+      -L, --log-level      STRING     Set the logging level, accepted values are: debug, info, warn, error and fatal [info]
+          --num-threads    INT        Number of threads used for loading data into the database [2]
+      -v, --verbose        BOOLEAN    [Deprecated] Set the level of the logging [false]
+      -D                              Dynamic parameters go here [{}]
+```
+For example, to load all human (GRCh37) data models from the `/tmp/data/cellbase/v4/homo_sapiens_grch37/mongodb/` created in section [[Build Data Models]], into the `cellbase_hsapiens_grch37_v4` database and creating the indexes as indicated in the `.js` scripts within `cellbase/cellbase-app/app/mongodb-scripts/`, run:
+
+```
+cellbase/build/bin$ ./cellbase.sh load -d variation --database cellbase_hsapiens_grch37_v4 -i /mnt/data/downloads/cellbase/v4/homo_sapiens_grch37/mongodb/ -L debug -Dmongodb-index-folder=/home/cafetero/appl/dev/cellbase/cellbase-app/app/mongodb-scripts/
 ```
 
-The indexes for those collections must be created using the '.js' scripts included in ~/cellbase/build/mongodb-scripts:
-```
-mongo localhost/cellbase_hsapiens_grch37_v3 < ~/cellbase/cellbase-app/app/mongodb-scripts/gene-indexes.js
-mongo localhost/cellbase_hsapiens_grch37_v3 < ~/cellbase/cellbase-app/app/mongodb-scripts/genome_sequence-indexes.js
-mongo localhost/cellbase_hsapiens_grch37_v3 < ~/cellbase/cellbase-app/app/mongodb-scripts/variation-indexes.js
-mongo localhost/cellbase_hsapiens_grch37_v3 < ~/cellbase/cellbase-app/app/mongodb-scripts/conserverd_region-indexes.js
-mongo localhost/cellbase_hsapiens_grch37_v3 < ~/cellbase/cellbase-app/app/mongodb-scripts/protein_functional_prediction-indexes.js
-```
+Please, note that the whole loading and indexing process may need ~24h to complete, depending on the available hardware.
 
-In some collections, a "chunkId" field is added to each document to improve query speed. Execute these '.js' scripts to add the chunk ids:
-```
-mongo localhost/cellbase_hsapiens_grch37_v3 < ~/cellbase/cellbase-app/app/mongodb-scripts/gene-chunkIds.js
-mongo localhost/cellbase_hsapiens_grch37_v3 < ~/cellbase/cellbase-app/app/mongodb-scripts/variation-chunkIds.js
-```
+
+**Warning notices**
+
+Variant annotation provided by default for the `variation` dataset, when building CellBase data from scratch, is ENSEMBL variation annotation. CellBase pre-annotated `variation` collection can only be obtained by the pre-built models provided at http://bioinfo.hpc.cam.ac.uk/downloads/cellbase/v4/homo_sapiens_grch37/mongodb/. Likewise, population frequencies for 1000 genomes project, UK10K project, GoNL project, ExAC, etc., are not included by default if building the models from scratch. These data are obtained by the CellBase team thanks to additional collaborations and will only be found at the already built `variation` data models provided at: http://bioinfo.hpc.cam.ac.uk/downloads/cellbase/v4/homo_sapiens_grch37/mongodb/
 
