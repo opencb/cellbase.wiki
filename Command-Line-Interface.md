@@ -25,6 +25,7 @@ There are **_five_** different commands available in the command line:
 * _build_
 * _load_
 * _query_
+* _query-grpc_
 * _variant-annotation_
 
 
