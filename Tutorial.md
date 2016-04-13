@@ -1,3 +1,5 @@
+## Deprecated
+
 ***
 
 * [Preliminars](Tutorial#preliminars)
