@@ -13,7 +13,6 @@
 * [[About]]
 
 **Tutorials**
-* _[[Tutorial]]_
 * [[Download and Installation]]
 * [[Command Line Interface]]
   * [[Download Sources]]
