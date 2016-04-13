@@ -19,7 +19,7 @@ CellBase has been developed and tested under GNU/Linux Mac operating system. It 
 To run CellBase CLI and web services you will need Java 8+. To execute _download_ command from CLI you will also need Perl and [Ensembl API](http://www.ensembl.org/info/docs/api/index.html) installed since it is used to get some information. Currently CellBase needs MongoDB 2.6+ as a database. We recommend using Tomcat 7+ for installing Java Web Services.
 
 ##### Installing
-It is good practice to install the content of the _tar.gz_ or _cellbase-app/build_ folder in a directory. This directory can be located wherever you want, typically in your _home_ or in _/opt_ folders. In this tutorial we are going to install CellBase in your _home_ folder, you can create a folder called _cellbase_ and then uncompress and copy the contents by executing:
+It is good practice to install the content of the _tar.gz_ or _cellbase/build_ folder in a directory. This directory can be located wherever you want, typically in your _home_ or in _/opt_ folders. In this tutorial we are going to install CellBase in your _home_ folder, you can create a folder called _cellbase_ and then uncompress and copy the contents by executing:
 
 ```
 mkdir cellbase
@@ -37,13 +37,9 @@ A help should be printed.
 
 
 ##### Installing Web Services - cellbase.war deployment
-After building Cellbase code (section above), a `.war` file should have been generated within the `cellbase-server/target` directory, for example:
+A `.war` file can be found within the `cellbase/build` directory. Move `cellbase.war` to the appropriate Tomcat directory, for example:
 
-`/tmp/cellbase/cellbase-server/target/cellbase.war`
-
-Move `cellbase.war` to the appropriate Tomcat directory, for example:
-
-`sudo cp /tmp/cellbase/cellbase-server/target/cellbase.war /var/lib/tomcat7/webapps/`
+`cp /tmp/cellbase/build/cellbase.war /var/lib/tomcat7/webapps/`
 
 Check correct deployment:
 
