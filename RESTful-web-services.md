@@ -4,7 +4,7 @@
 
 A list of all available web services end points is available at:
 
-https://bioinfo.hpc.cam.ac.uk/cellbase/webservices/
+http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/
 
 powered by the [Swagger](http://swagger.io/) project.
 
