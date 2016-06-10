@@ -16,6 +16,7 @@ Both a Python library for programmatic access and a CLI are provided:
 
 The Python library code can be accessed at 
 https://github.com/opencb/cellbase/tree/develop/clients/python/lib
+
 Programmatic API is provided by the CellBaseClient class. This class can be configured by means of a [configuration.json](https://github.com/opencb/cellbase/blob/develop/clients/python/lib/resources/configuration.json) file. CellBaseClient class will access the RESTful Web Services through the _get_ method it implements. Thus, this method needs to be provided with those parameters which are required by the URL: appropriate _species_ name (e.g. hsapiens), _subcategory_ of data to query (e.g. gene, _category_ is not required since can be inferred from the _subcategory_ value), _id_ to search for (e.g. HGNC symbol) and _method_ to query (e.g. search). Not all of these values are required for al possible queries. Please, for more details on possible values and value-combinations for these parameters refer to http://bioinfo.hpc.cam.ac.uk/cellbase/webservices and https://github.com/opencb/cellbase/wiki/RESTful-web-services.
 
 Please, find more details on how to install the python package and how to use the python library at: [[Using the Python client]]
