@@ -12,58 +12,51 @@ Both a Python library for programmatic access and a CLI are provided:
 * [Command Line Interface](Python-client#command-line-interface)
 
 
+## Python library
+
+The Python library code can be accessed at 
+https://github.com/opencb/cellbase/tree/develop/clients/python/lib
+Programmatic API is provided by the CellBaseClient class. This class can be configured by means of a [configuration.json](https://github.com/opencb/cellbase/blob/develop/clients/python/lib/resources/configuration.json) file. CellBaseClient class will access the RESTful Web Services through the _get_ method it implements. Thus, this method needs to be provided with those parameters which are required by the URL: appropriate _species_ name (e.g. hsapiens), _subcategory_ of data to query (e.g. gene, _category_ is not required since can be inferred from the _subcategory_ value), _id_ to search for (e.g. HGNC symbol) and _method_ to query (e.g. search). Not all of these values are required for al possible queries. Please, for more details on possible values and value-combinations for these parameters refer to http://bioinfo.hpc.cam.ac.uk/cellbase/webservices and https://github.com/opencb/cellbase/wiki/RESTful-web-services.
+
+Please, find more details on how to install the python package and how to use the python library at: [[Using the Python client]]
+
+
+
+
 ## Command Line Interface
 
 The client provides a CLI which can be accessed through the executable at:
 
 ```
-$ python3 cellbase/clients/python/pycellbase.py -h
-usage: pycellbase.py [-h] --type T --method M [--id I [I ...]] [--species S]
-                     [--options O [O ...]] [--conf I]
+cellbase$ python3 clients/python/cellbase-client.py -h
+usage: cellbase-client.py [-h] --type T [-o OUTPUT] --resource M
+                          [--id I [I ...]] [--species S] [--conf I]
+                          [--include F [F ...] | --exclude X [X ...]]
+                          [--limit LIMIT] [--skip SKIP]
 
 CellBase client 1.0
 
 optional arguments:
-  -h, --help           show this help message and exit
-  --type T             String indicating the type of data to be queried
-  --method M           String indicating the method to be queried
-  --id I [I ...]       String indicating the id(s) to be queried (if needed)
-  --species S          String indicating the species to query
-  --options O [O ...]  String with a list of &-separated filtering options.
-                       For example: source=clinvar&skip=10&limit=200
-  --conf I             Path to a .json file containing CellBase client
-                       configuration (if needed)
+  -h, --help            show this help message and exit
+  --type T              String indicating the subcategory of the IDs to be
+                        queried
+  -o OUTPUT, --output OUTPUT
+                        store the results to a json file
+  --resource M          String indicating the method to be queried
+  --id I [I ...]        String indicating the id(s) to be queried (if needed)
+  --species S           String indicating the species to query
+  --conf I              Path to a .json file containing CellBase client
+                        configuration (if needed)
+  --include F [F ...]   String indicating the field to be returned
+  --exclude X [X ...]   String indicating the field to be excluded
+  --limit LIMIT         Integer indicating the number of results to be
+                        returned (if neede)
+  --skip SKIP           Integer indicating the number of results to skip (if
+                        needed)
 ```
 
-The CLI will access CellBase data through the REST API and implements all its functionality. Please, see below allowed values for --type and --method parameters:
+The CLI will access CellBase data through the REST API and implements all its functionality. Please, for more details on possible values and value-combinations for these parameters refer to http://bioinfo.hpc.cam.ac.uk/cellbase/webservices and https://github.com/opencb/cellbase/wiki/RESTful-web-services.
 
-#### --type
-Available options: "clinical","exon","gene","variant","chromosome","meta","protein","snp","tf","id"
-
-#### --method
-Available methods depend on selected data type at the previous --type parameter:
-
-**clinical:** "all", "help", "listAcc", "phenotype-gene"
-
-**exon:** "stats", "first", "help", "model", "count", "aminos", "info", "region", "sequence", "transcript"
-
-**gene:** "tfbs", "biotype", "count", "first", "help", "list", "model", "stats", "clinical", "info", "mirna_target", "mutation", "next", "ppi", "protein", "snp", "stats", "all", "transcript", "count", "first", "fullinfo", "function_prediction", "gene", "mutation", "region", "sequence", "variation"
-
-**chromosome:** "all", "help", "list", "model", "ctyoband", "info", "size"
-
-**meta:** "help", "species", "versions"
-
-**protein:** "gene", "help", "model", "fullinfo", "all", "info", "name", "reference", "sequence", "transcript"
-
-**region:** "exon", "help", "model", "clinical", "conservation", "conserved_region", "cpg_island", "cytoband", "tfbs", "gene", "mutation", "phenotype", "regulatory", "sequence", "snp", "structural_variation", "transcript"
-
-**snp:** "xref", "consequence_types", "count", "first", "help", "model", "sequence", "phenotypes", "regulatory", "stats", "info", "next", "phenotype", "population_frequency", "consequence_type"
-
-**species:** "help", "info"
-
-**tf:** "annotation", "help", "tfbs"
-
-**id:** "help", "model", "contains", "gene", "info", "snp", "starts_with", "xref"
 
 ## Configuration
 Client configuration parameters can be found at:
@@ -73,11 +66,14 @@ cellbase/clients/python/lib/resources/configuration.json
 Main configuration parameters have to do with the CellBase _version_ the client will query, host _url_ and host _port_. Please see below an example of the _configuration.json_ content:
 ```
 {
-  "version": "v3",
-  "apiVersion": "v3.1",
+  "version": "v4",
+  "apiVersion": "v4.0",
   "wiki": "https://github.com/opencb/cellbase/wiki",
   "database": {
-	"host": "bioinfodev.hpc.cam.ac.uk",
+	"hosts": {
+      "first": "bioinfodev.hpc.cam.ac.uk",
+      "second": ""
+    },
     "port": 80
   }
 }
