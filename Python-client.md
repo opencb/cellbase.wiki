@@ -1,8 +1,17 @@
+## (Under construction) 
+
 ##### Note: Python client available from version 4.1 onwards (current develop branch)
 Python client code is implemented for Python 3 and distributed together with the rest of the CellBase code. Client code can be found at:
 ```
 cellbase/clients/python
 ```
+
+Both a Python library for programmatic access and a CLI are provided:
+
+* [Python library](Python-client#library)
+* [Command Line Interface](Python-client#command-line-interface)
+
+
 ## Command Line Interface
 
 The client provides a CLI which can be accessed through the executable at:
