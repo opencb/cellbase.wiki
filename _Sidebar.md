@@ -24,3 +24,4 @@
 * [[Using RESTful web services]]
 * [[Using CellBase clients]]
   * [[Using the Python client]]
+  * [[Using the R library client]]
