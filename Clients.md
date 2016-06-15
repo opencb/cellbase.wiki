@@ -6,4 +6,4 @@ A Python client is currently provided within the CellBase implementation. For mo
 
 Likewise, an R library is currently provided:
   * [[Some more R library details | R client]]
-  * [[Using the Python client]]
+  * [[Using the R library]]
