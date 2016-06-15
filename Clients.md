@@ -4,4 +4,6 @@ A Python client is currently provided within the CellBase implementation. For mo
   * [[Some more Python client details | Python client]]
   * [[Using the Python client]]
 
-##### Note: An R client is also being developed and is scheduled to be ready for version 4.1.
+Likewise, an R library is currently provided:
+  * [[Some more R library details | R client]]
+  * [[Using the Python client]]
