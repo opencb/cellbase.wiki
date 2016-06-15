@@ -8,6 +8,7 @@
 * [[RESTful Web Services]]
 * [[Clients]]
   * [[Python client]]
+  * [[R client]]
 * [[Release Notes and Roadmap]]
 * [[Who is using CellBase]]
 * [[About]]
