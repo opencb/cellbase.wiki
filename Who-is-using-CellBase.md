@@ -1,8 +1,9 @@
-CellBase is currently used in many different projects and applications such as:
-
-* <a href="http://www.genomemaps.org/" target="_blank"><strong>Genome Maps</strong></a> is a high-performance HTML5 genome browser that also visualizes BAM and VCF files stored in remote and local machines
-* [EMBL-EBI EVA](http://www.ebi.ac.uk/eva/) is an open-access database of all types of genetic variation data from all species. The EVA provides access to highly detailed, granular, raw variant data from human, with other species to follow.
-* [BierApp](http://bierapp.babelomics.org/) allows user to upload VCF files and and visualize the effect of their variants
-* [Babelomics](http://www.babelomics.org/) a gene expression, genome variation and functional profiling analysis suite
-
-
+CellBase has been proven to be an extremely powerful tool in a number of different environments. Some of the most important projects and institutions using CellBase are listed below:
+ * [Genomics England (GEL)](http://www.genomicsengland.co.uk/). Also known as the 100K genomes project, will sequence 100,000 patients with rare inherited disease, common cancers and pathogens from the National Health System (NHS) in England. GEL is currently using CellBase as its variant annotation source.
+ * The [EMBL-EBI European Variation Archive (EVA)](http://www.ebi.ac.uk/eva/?Home). EVA is an open-access database of all types of genetic variation data from all species. CellBase is used to query genome annotation and is the backend of the EVA-clinical repository. EMBL-EBI public installation of CellBase can be accessed at http://www.ebi.ac.uk/cellbase/webservices.
+ * [The International Cancer Genome Consortium (ICGC)](https://dcc.icgc.org/), which aims to obtain a comprehensive description of genomic, transcriptomic and epigenomic changes in more than 50 different tumor types and subtypes. This project is using CellBase to retrieve genome annotations and sequences of reference genomes.
+ * [The Centre for Therapeutic Target validation (CTTV)](https://www.targetvalidation.org/). The CTTV is a public-private initiative funded by The EMBL-EBI, The Wellcome Trust Sanger Institute and Glaxosmithkline to generate evidence on the validity of therapeutic targets based on genome-scale experiments and analysis. CellBase is used to store and manage variant clinical data which are then integrated within the CTTV platform.
+The University of Cambridge offers public access to a CellBase installation at http://bioinfo.hpc.cam.ac.uk/cellbase/webservices/
+ * <a href="http://www.genomemaps.org/" target="_blank"><strong>Genome Maps</strong></a> is a high-performance HTML5 genome browser that also visualizes BAM and VCF files stored in remote and local machines
+ * [BierApp](http://bierapp.babelomics.org/) allows user to upload VCF files and and visualize the effect of their variants
+ * [Babelomics](http://www.babelomics.org/) a gene expression, genome variation and functional profiling analysis suite
