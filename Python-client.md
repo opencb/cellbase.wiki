@@ -1,6 +1,6 @@
 ## (Under construction) 
 
-##### Note: Python client available from version 4.1 onwards (current develop branch)
+##### Note: Python client available from version 4.5 onwards (current develop branch)
 Python client code is implemented for Python 3 and distributed together with the rest of the CellBase code. Client code can be found at:
 ```
 cellbase/clients/python
