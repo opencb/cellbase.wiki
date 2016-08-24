@@ -1,4 +1,6 @@
-CellBase has been implemented in a very modular way providing a three layer architecture (Figure ARCHITECTUREIMAGE), enabling different access levels and use cases of the system:
+CellBase has been implemented in a very modular way providing a three layer architecture, enabling different access levels and use cases of the system:
+
+
 
 1) MongoDB Databases in current implementation.  An independent MongoDB database is created for each species and assembly. Collection schemas and indexes were designed to ensure an efficient response to the main expected queries (See https://github.com/opencb/cellbase/wiki/MongoDB-implementation for detailed specification of current mongo schema)
 
