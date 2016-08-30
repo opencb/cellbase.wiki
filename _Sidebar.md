@@ -22,7 +22,7 @@
   * [[Query]]
   * [[Annotate variants]]
 * [[Using RESTful web services]]
-  * [[Using the Python library]]
-  * [[Using the R library]]
+  * [[Python client library]]
+  * [[R client library]]
 * [[Using CellBase clients]]
 
