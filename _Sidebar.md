@@ -6,7 +6,7 @@
 * [[Data Models]]
 * [[MongoDB implementation]]
 * [[RESTful Web Services]]
-* [[Clients]]
+  * [[Clients]]
   * [[Python client]]
   * [[R client]]
 * [[Release Notes and Roadmap]]
