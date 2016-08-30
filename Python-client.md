@@ -21,7 +21,7 @@ Programmatic API is provided by the [CellBaseClient](https://github.com/opencb/c
 
 The [CellBaseClient](https://github.com/opencb/cellbase/blob/develop/clients/python/lib/CellBaseClient.py) class must be provided with connection details passed through a [CellBaseClientConfig](https://github.com/opencb/cellbase/blob/develop/clients/python/lib/CellBaseClientConfig.py) object: _host_, _port_ and CellBase _version_.
 
-Please, find more details on how to install the python package and how to use the python library at: [[Using the Python client]]
+Please, find more details on how to install the python package and how to use the python library at: [[Python client library]]
 
 
 
