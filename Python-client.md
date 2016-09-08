@@ -9,6 +9,7 @@
 ## Package notes
 
 - **PyCellBase** is compatible with both Python 2 and 3.
+- This package makes use of multithreading to improve performance when the number of queries exceed a specific limit.
 - It is distributed:
   - With the rest of the CellBase code at `cellbase/clients/python`.
   - Via *PyPI - the Python Package Index* **(not available yet)**
