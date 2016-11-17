@@ -26,9 +26,22 @@ Data provided by the variant annotator is the result of integrating most of the 
 
 ### Benchmark
 
-Exhaustive comparison of sequence effect predictions was made against VEP (83) results for the whole 1000 Genome Phase 3 variant set (83 million variants, 346 million effect predictions), yielding a 99.999% of concordance with Ensembl VEP Consequence Types (see https://github.com/opencb/cellbase/wiki/Variant-Annotation for a detailed report on known differences).
+Exhaustive comparison of sequence effect predictions was made against VEP (83) results for the whole 1000 Genome Phase 3 variant set (83 million variants, 346 million effect predictions), yielding a 99.999% of concordance with Ensembl VEP Consequence Types.
+ * VEP annotations: 346M
+ * CellBase annotations: 346M
+ * Coincidence at SO term level (346M annotations)
+  - Annotations provided by VEP and not provided by CellBase: 
+    * 3364 (99.999% coincidence)
+    * 61% (2060) of these due to differences on miRNA data sources
+    * 39% Difficulties with VEP output format parsing
+  - Annotations provided by CellBase and not provided by VEP:
+    * 4918 (99.999% coincidence)
+    * 60% (2970) of these due to differences on miRNA data sources
+    * Difficulties with VEP output format parsing
+ * Coincidence at variant level  (83M variants)
+  - Variants with conflicting annotation: 4990 (99.994% coincidence)
 
 
 ### Custom annotations
 
-CellBase variant annotations can be complemented with custom annotations provided by the user. This custom annotations must be provided within a VCF file and will be read from the INFO column.
+CellBase variant annotations can be complemented with custom annotations provided by the user. The variant annotation CLI allows to provide a VCF file with custom annotation in the INFO column.
