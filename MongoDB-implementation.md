@@ -14,7 +14,7 @@ cellbase_mmusculus_grcm38_v3
 ```
 
 
-A number of collections are created within each database, not all of them will be available for all species depending on the available annotation for each species:
+A number of collections are created within each database, not all of them will be available for all species depending on the available data for each species:
 
 ```
 gene
