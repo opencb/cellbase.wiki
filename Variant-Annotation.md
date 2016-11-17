@@ -8,6 +8,7 @@ The typical input for the CellBase variant annotator will be a VCF file, althoug
 ## Data sources
 Data provided by the variant annotator is the result of integrating most of the annotations available at the CellBase knowledge base: ENSEMBL's core transcript annotation such as location, id, strand, biotype,etc.; protein annotation provided by UniProt, InterPro, SIFT and PolyPhen; population frequencies provided by the European Variation Archive for The 1000 Genomes Project Phase 3, The Exome Server Project (EVS), The  Exome Aggregation Consortium v3 (ExaC) and The Genomes of the Netherlands (GoNL); sequence conservation from PhastCons and PhyloP; gene expression values from The Genome Expression Atlas and The Genotype-Tissue Expression project (GTEx); gene drug interaction data from The Drug Gene Interaction Database (DGIdb) and the Human Phenotype Ontology database (HPO); clinical variants annotation from ClinVar and The Catalogue of Somatic Mutations in Cancer (COSMIC). Sequence effect prediction is also calculated on the fly and described by Sequence Ontology (SO) terms. We are constantly working to integrate new data sources in the knowledgebase.
 
+<!--
 ### Summary
 
 | Annotation           |  Homo Sapiens GRCh37      |  Homo Sapiens GRCh38     | Others                |
@@ -20,7 +21,7 @@ Data provided by the variant annotator is the result of integrating most of the 
 <sup>1</sup> More info at http://www.ensembl.org/info/genome/variation/predicted_data.html
 
 <sup>2</sup> PhastCons, PhyloP and GERP
-
+-->
 # Benchmark
 Exhaustive comparison of sequence effect predictions was made against VEP (78) results for the whole 1000 Genome Phase 1 variant set (XX million variants, XXX million effect predictions), yielding a 99.9997% of concordanced with Ensembl VEP Consequence Types (see https://github.com/opencb/cellbase/wiki/Variant-Annotation for a detailed report on known differences).
 
