@@ -13,6 +13,7 @@ Data provided by the variant annotator is the result of integrating most of the 
 | Annotation           |  Homo Sapiens GRCh37      |  Homo Sapiens GRCh38     | Others                |
 | -------------------- |:-------------------------:|:------------------------:|:----------------------:|
 | Consequence Types<sup>1</sup> | :heavy_check_mark:        | :heavy_check_mark:       | :heavy_check_mark:    |
+| Population frequencies | :heavy_check_mark:      | :heavy_check_mark: | :heavy_multiplication_x: |
 | Conservation Scores<sup>2</sup> | :heavy_check_mark:      | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | Protein Subs. Scores<sup>3</sup> | :heavy_check_mark:        | :heavy_check_mark:       | :heavy_multiplication_x: |
 
