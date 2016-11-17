@@ -13,7 +13,7 @@ cellbase_mmusculus_grcm38_v3
 ...
 ```
 
-
+Please, note that the assembly identifier appears with all letters in lowercase and without hyphens or dots.
 A number of collections are created within each database, not all of them will be available for all species depending on the available data for each species:
 
 ```
