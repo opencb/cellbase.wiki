@@ -7,7 +7,7 @@ The first step is to import the module and initialize the CellBaseClient:
 >>> cbc = CellBaseClient()
 ```
 
-The second step is to create the specific client for the data we want to query:
+The second step is to create the specific client for the data we want to query (in this example we want to obtain information for a gene):
 
 ```python
 >>> gc = cbc.get_gene_client()
@@ -16,7 +16,7 @@ The second step is to create the specific client for the data we want to query:
 And now, you can start asking to the CellBase RESTful service by providing a query ID:
 
 ```python
->>> tfbs_responses = gc.get_tfbs('BRCA1')
+>>> tfbs_responses = gc.get_tfbs('BRCA1')  # Obtaining TFBSs for BRCA1 gene
 ```
 
 Responses are retrieved as JSON formatted data. Therefore, fields can be queried by key:
@@ -69,10 +69,22 @@ If there is an available resource, but there is not an available method in this 
 'E2F4'
 ```
 
-Optional filters and extra options can be added as key-value parameters:
+Optional filters and extra options can be added as key-value parameters (value can be a comma-separated string or a list):
 
 ```python
 >>> tfbs_responses = gc.get_tfbs('BRCA1')
+>>> len(res[0]['result'])
+175
+```
+
+```python
+>>> tfbs_responses = gc.get_tfbs('BRCA1', include='name,id')
+>>> len(res[0]['result'])
+175
+```
+
+```python
+>>> tfbs_responses = gc.get_tfbs('BRCA1', include = ['name', 'id'])
 >>> len(res[0]['result'])
 175
 ```
@@ -101,9 +113,7 @@ Default configuration:
 
 ```python
 >>> cbc.get_config()
-{'hosts': ['bioinfo.hpc.cam.ac.uk:80/cellbase',
-           'bioinfodev.hpc.cam.ac.uk:80/cellbase-4.5.0-beta'],
- 'host': 'bioinfo.hpc.cam.ac.uk:80/cellbase',
+{'host': 'bioinfo.hpc.cam.ac.uk:80/cellbase',
  'version': 'v4',
  'species': 'hsapiens'}
  ```
@@ -113,15 +123,28 @@ A custom configuration can be passed to CellBaseClient with a ConfigClient objec
 ```python
 >>> from pycellbase.cbconfig import ConfigClient
 >>> from pycellbase.cbclient import CellBaseClient
+
 >>> cc = ConfigClient('config.json')
 >>> cbc = CellBaseClient(cc)
 ```
 
-If you want to change the configuration you can directly modify the ConfigClient object:
+A custom configuration can also be passed as a dictionary:
+
+```python
+>>> from pycellbase.cbconfig import ConfigClient
+>>> from pycellbase.cbclient import CellBaseClient
+
+>>> custom_config = {'hosts': ['bioinfo.hpc.cam.ac.uk:80/cellbase'], 'version': 'v4', 'species': 'hsapiens'}
+>>> cc = ConfigClient(custom_config)
+>>> cbc = CellBaseClient(cc)
+```
+
+If you want to change the configuration on the fly you can directly modify the ConfigClient object:
 
 ```python
 >>> cc = ConfigClient()
 >>> cbc = CellBaseClient(cc)
+
 >>> cbc.get_config()['version']
 'v4'
 
@@ -146,7 +169,7 @@ gc = cbc.get_gene_client()
 
 # Retrieving transcription factor binding sites (TFBS) for a gene list
 gene_list = ['BRCA1', 'BRCA2', 'LDLR']
-tfbs_responses = gc.get_tfbs(gene_list)
+tfbs_responses = gc.get_tfbs(gene_list, include='id')
 
 # Printing the number of TFBS found for each gene
 for response in tfbs_responses:
