@@ -109,14 +109,19 @@ The best way to know which data can be retrieved for each client is either check
 
 Configuration stores the REST services host, API version and species.
 
-Default configuration:
+Getting the default configuration:
 
 ```python
->>> cbc.get_config()
-{'host': 'bioinfo.hpc.cam.ac.uk:80/cellbase',
- 'version': 'v4',
- 'species': 'hsapiens'}
+>>> ConfigClient().get_default_configuration()
+{'version': 'v4', 'species': 'hsapiens', 'rest': {'hosts': ['http://bioinfo.hpc.cam.ac.uk:80/cellbase']}}
  ```
+
+Showing the configuration parameters being used at the moment:
+
+```python
+>>> cbc.show_configuration()
+{'host': 'bioinfo.hpc.cam.ac.uk:80/cellbase', 'version': 'v4', 'species': 'hsapiens'}
+```
 
 A custom configuration can be passed to CellBaseClient with a ConfigClient object. JSON and YML files are supported:
 
