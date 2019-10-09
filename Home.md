@@ -1,4 +1,7 @@
 
+# Documentation has been moved to http://docs.opencb.org/display/cellbase
+
+
 ### Welcome to the **CellBase** wiki!
 During the last years the advances of high-throughput technologies in biology have produced an unprecedented growth of repositories and databases storing relevant biological data. Today there is more biological information than ever but unfortunately the current status of many of these repositories is far from being optimal many times. Some of the most common problems are: a) information is spread out in many small repositories and databases, b) lack of standards between different repositories, c) unsupported databases, d) specific and unconnected information, etc.
 
